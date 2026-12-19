@@ -1,0 +1,181 @@
+/* Układ i typografia według broszur: Dodge (czerń, czerwone ukosy, wąskie wersaliki) i Chrysler (spokojne tło, logotyp w ramce). */
+:root {
+  color-scheme: light;
+  --bg: #fff; --ink: #161616; --mute: #595959; --line: #c9c9c7; --soft: #f0f0ee; --red: #c8161d; --sage: #59664f;
+  --cond: "Barlow Condensed", "Arial Narrow", "Roboto Condensed", sans-serif;
+  --text: "Barlow Semi Condensed", "Arial Narrow", Arial, sans-serif;
+  --geo: "Jost", "Century Gothic", "Futura", sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 1.0625rem/1.5 var(--text); }
+:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+.vh { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+[hidden] { display: none !important; }
+a { color: inherit; text-underline-offset: 3px; }
+button, input, select { font: inherit; color: inherit; border-radius: 0; }
+p { margin: 0; }
+
+.top, main, footer p { max-width: 1320px; margin: 0 auto; padding-inline: clamp(1rem, 3vw, 2rem); }
+.top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-block: .5rem; }
+h1 { margin: 0; font: 500 1.125rem/1.25 var(--cond); letter-spacing: .02em; }
+.lang { display: flex; flex: none; }
+.lang a { display: grid; place-items: center; min-height: 44px; padding: 0 .75rem; font-family: var(--cond); font-size: 1.125rem; text-decoration: none; border-bottom: 3px solid transparent; }
+.lang a[aria-current] { border-color: var(--red); font-weight: 600; }
+
+/* dwie okładki */
+.covers { display: grid; grid-template-columns: 1fr 1fr; }
+.cover { position: relative; overflow: hidden; isolation: isolate; min-height: clamp(17rem, 27vw, 24rem); padding: clamp(1rem, 3vw, 2.25rem); display: flex; flex-direction: column; justify-content: space-between; gap: 1.5rem; }
+.cover p { text-wrap: balance; }
+.lineup { font-size: 1.125rem; line-height: 1.35; }
+.dodge { background: #0c0c0c; color: #fff; font-family: var(--cond); }
+.dodge::before, .dodge::after { content: ""; position: absolute; z-index: -1; inset: 0; }
+.dodge::before { background: var(--red); clip-path: polygon(56% 0, 78% 0, 44% 100%, 22% 100%); }
+.dodge::after { background: #8e0f15; clip-path: polygon(84% 0, 106% 0, 72% 100%, 50% 100%); }
+.dodge .lockup { order: 2; align-self: flex-end; background: #0c0c0c; padding: .7rem 1.1rem .8rem; }
+.dodge .lineup { align-self: flex-start; background: #0c0c0c; padding: .35rem .7rem; letter-spacing: .04em; }
+.dodge .cy { font-size: 1.35rem; line-height: 1.1; letter-spacing: .14em; }
+.dodge .cn { font-size: clamp(1.5rem, 3.1vw, 2.75rem); line-height: 1.1; letter-spacing: .08em; text-transform: uppercase; font-weight: 500; }
+.dodge .cn i { color: #f0363d; letter-spacing: -.02em; }
+/* do 2015 roku okładki Dodge'a były jasne, z czerwonym polem tytułu */
+.covers:is([data-y="2008"],[data-y="2009"],[data-y="2010"],[data-y="2011"],[data-y="2012"],[data-y="2013"],[data-y="2014"],[data-y="2015"]) .dodge { background: #dcdcda; }
+.covers:is([data-y="2008"],[data-y="2009"],[data-y="2010"],[data-y="2011"],[data-y="2012"],[data-y="2013"],[data-y="2014"],[data-y="2015"]) .dodge::before { background: #161616; }
+.covers:is([data-y="2008"],[data-y="2009"],[data-y="2010"],[data-y="2011"],[data-y="2012"],[data-y="2013"],[data-y="2014"],[data-y="2015"]) .dodge::after { background: #b4b4b1; }
+.covers:is([data-y="2008"],[data-y="2009"],[data-y="2010"],[data-y="2011"],[data-y="2012"],[data-y="2013"],[data-y="2014"],[data-y="2015"]) .dodge .lockup { background: var(--red); }
+.covers:is([data-y="2008"],[data-y="2009"],[data-y="2010"],[data-y="2011"],[data-y="2012"],[data-y="2013"],[data-y="2014"],[data-y="2015"]) .dodge .cn i { color: #fff; }
+
+.chrysler { --c1: #93a189; --c2: #151a13; background: var(--c1); color: var(--c2); font-family: var(--geo); transition: background .25s; }
+.chrysler::before { content: "T&C"; position: absolute; z-index: -1; right: -.04em; bottom: -.3em; font: 300 clamp(13rem, 27vw, 25rem)/1 var(--geo); letter-spacing: -.07em; opacity: .1; white-space: nowrap; }
+.chrysler .lockup { align-self: flex-start; border: 1.5px solid; padding: .7rem 1.1rem .75rem; text-transform: uppercase; }
+.chrysler .cy, .chrysler .cb { font-size: 1.2rem; line-height: 1.2; letter-spacing: .24em; }
+.chrysler .tc { font-size: clamp(3rem, 5.6vw, 4.75rem); line-height: 1; letter-spacing: -.04em; }
+.chrysler .cn { font-size: 1.125rem; line-height: 1.25; letter-spacing: .1em; }
+.covers[data-y="2008"] .chrysler { --c1: #c3d0dc; --c2: #14212e; }
+.covers[data-y="2009"] .chrysler { --c1: #2a2226; --c2: #f3eee9; }
+.covers[data-y="2010"] .chrysler { --c1: #412620; --c2: #f6e7c8; }
+.covers[data-y="2011"] .chrysler { --c1: #0e0f11; --c2: #f1f1ef; }
+.covers[data-y="2012"] .chrysler { --c1: #cfd4d5; --c2: #1b1f21; }
+.covers[data-y="2014"] .chrysler { --c1: #4a3d20; --c2: #f7f0dc; }
+.covers[data-y="2015"] .chrysler { --c1: #3c4046; --c2: #f4f4f2; }
+.covers[data-y="2016"] .chrysler { --c1: #f1f1f0; --c2: #1f1f1f; }
+.covers .chrysler.ended { --c1: #e4e4e2; --c2: #595959; }
+
+/* czarna listwa ze stopki broszury jako wybór rocznika */
+.years { border: 0; margin: 0; min-width: 0; background: #0c0c0c; color: #fff; padding: 0; }
+.years legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+#years { max-width: 1320px; margin: 0 auto; padding-inline: clamp(0rem, 3vw, 2rem); display: grid; grid-template-columns: repeat(12, 1fr); }
+#years label { position: relative; cursor: pointer; }
+#years input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+#years span { display: grid; place-items: center; min-height: 56px; font: 500 1.35rem/1 var(--cond); letter-spacing: .05em; }
+#years label:hover span { background: #333; }
+#years input:checked + span { background: var(--red); }
+#years input:focus-visible + span { outline: 3px solid #fff; outline-offset: -5px; }
+
+main { padding-block: .5rem 2.5rem; }
+section { margin-top: 2.75rem; }
+h2 { margin: 0 0 .5rem; font: 600 clamp(1.6rem, 3vw, 2.15rem)/1.15 var(--cond); letter-spacing: .015em; scroll-margin-top: 1rem; }
+h2::before { content: "/// " / ""; color: var(--red); letter-spacing: -.02em; }
+h3, h4 { margin: 0; }
+.lead { margin-bottom: 1.25rem; color: var(--mute); max-width: 68ch; }
+.yr { font-weight: 400; }
+small { font-size: 1rem; color: var(--mute); }
+
+/* zestawienia jak strony wersji w broszurach */
+.sum, .pkgs { display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; }
+.sum > *, .pkgs > * { padding-right: clamp(1rem, 3vw, 2.5rem); min-width: 0; }
+.sum > .C, .pkgs > .C { border-left: 1px solid var(--line); padding: 0 0 0 clamp(1rem, 3vw, 2.5rem); }
+.pkgs > :only-child { grid-column: 1 / -1; padding-right: 0; }
+.D > h3 { font: 400 1.75rem/1.2 var(--cond); letter-spacing: .07em; text-transform: uppercase; color: var(--red); }
+.C > h3 { font: 400 1.5rem/1.4 var(--geo); letter-spacing: .05em; text-transform: uppercase; color: var(--sage); }
+.sum h4 { display: flex; align-items: center; gap: .75rem; margin: 1rem 0 .35rem; font: 600 1.125rem/1.3 var(--cond); letter-spacing: .02em; }
+.sum h4::after { content: ""; flex: 1; border-top: 1px solid var(--ink); min-width: 1rem; }
+.sum ul, .pi { list-style: none; margin: 0; padding: 0; }
+.sum li, .pi li { position: relative; padding-left: .9rem; margin: .15rem 0; line-height: 1.4; }
+.sum li::before, .pi li::before { content: "•" / ""; position: absolute; left: 0; }
+.note { border-top: 1px solid var(--ink); padding-top: .6rem; margin-top: 1.5rem; max-width: 80ch; }
+
+.trims { display: grid; gap: .5rem; margin: 1rem 0 1.25rem; }
+.tr { display: flex; flex-wrap: wrap; gap: .35rem; align-items: center; }
+.bn { width: 5.5rem; font: 500 1.25rem/1 var(--cond); letter-spacing: .06em; text-transform: uppercase; color: var(--red); }
+.tr.C .bn { font: 400 1.1rem/1 var(--geo); color: var(--sage); letter-spacing: .03em; }
+.tr button { min-height: 44px; padding: 0 .85rem; font: 500 1.125rem/1 var(--cond); letter-spacing: .03em; background: #fff; border: 1px solid #8a8a88; cursor: pointer; }
+.tr button:hover { border-color: var(--ink); background: var(--soft); }
+.tr button[data-b][aria-pressed=true] { background: #0c0c0c; border-color: #0c0c0c; color: #fff; }
+.tr.C button[data-b][aria-pressed=true] { background: var(--sage); border-color: var(--sage); }
+.tr button[data-all] { border-color: transparent; padding-inline: .4rem; text-decoration: underline; text-underline-offset: 4px; }
+.tools { display: flex; flex-wrap: wrap; gap: 1rem 1.25rem; align-items: end; }
+.tools label > span { display: block; font: 600 1.0625rem/1.3 var(--cond); margin-bottom: .25rem; }
+.tools input[type=search], .tools select { min-height: 44px; width: 100%; padding: .3rem .6rem; background: #fff; border: 1px solid #757573; }
+.search { flex: 1 1 16rem; max-width: 24rem; } .jump { flex: 0 1 15rem; }
+.switch { display: flex; align-items: center; gap: .6rem; min-height: 44px; cursor: pointer; position: relative; }
+.tools .switch > span { margin: 0; }
+.switch input { position: absolute; opacity: 0; width: 26px; height: 44px; margin: 0; cursor: pointer; }
+.switch i { width: 26px; height: 26px; border: 1.5px solid var(--ink); flex: none; display: grid; place-items: center; }
+.switch input:checked + i { background: var(--red); border-color: var(--red); }
+.switch input:checked + i::after { content: ""; width: 7px; height: 13px; border: solid #fff; border-width: 0 3px 3px 0; transform: translateY(-2px) rotate(45deg); }
+.switch input:focus-visible + i { outline: 3px solid var(--red); outline-offset: 2px; }
+.legend { list-style: none; display: flex; flex-wrap: wrap; gap: .2rem 1.4rem; padding: 0; margin: 1.25rem 0 .1rem; }
+.legend li { display: flex; align-items: center; gap: .35rem; }
+.count { margin: 0 0 .5rem; color: var(--mute); min-height: 1.5em; }
+
+/* tabela "Buyer's Guide"; widoczny nagłówek jest osobny, żeby przyklejał się do góry mimo przewijania w bok */
+.thead { position: sticky; top: 0; z-index: 3; overflow: hidden; background: #fff; border-bottom: 1.5px solid var(--ink); }
+.scroll { overflow-x: auto; position: relative; }
+table { --f: 24rem; border-collapse: separate; border-spacing: 0; table-layout: fixed; width: 100%; min-width: calc(var(--f) + var(--n) * 4.5rem); }
+col.f { width: var(--f); }
+.thead td, .thead th { padding: .4rem .25rem; font: 500 1.0625rem/1.15 var(--cond); letter-spacing: .03em; vertical-align: bottom; overflow-wrap: break-word; }
+.thead td { text-align: left; padding-left: 0; background: #fff; position: relative; left: var(--x, 0); z-index: 1; }
+.thead th.D { color: var(--red); } .thead th.C { color: var(--sage); }
+.thead tr:last-child th { border-left: 1px solid var(--line); }
+.thead .bh th { color: #fff; text-align: left; padding: .3rem .6rem; text-transform: uppercase; letter-spacing: .08em; }
+.thead .bh span { display: inline-block; }
+.thead .bh .D { background: #0c0c0c; } .thead .bh .C { background: var(--sage); font-family: var(--geo); font-weight: 400; font-size: 1rem; }
+#table th[scope=row] { position: sticky; left: 0; z-index: 1; background: #fff; text-align: left; font: 400 1.125rem/1.25 var(--cond); letter-spacing: .015em; padding: .3rem .75rem .3rem 0; border-bottom: 1px solid var(--line); }
+#table td { text-align: center; padding: 0; border-bottom: 1px solid var(--line); border-left: 1px solid var(--line); height: 34px; position: relative; }
+#table td.C { background: #f3f5f1; }
+#table td.first, .thead tr:last-child th.first { border-left: 2px solid var(--ink); }
+#table tbody tr:hover th[scope=row], #table tbody tr:not(.cat):hover td { background: #e9e9e6; }
+#table .cat th { text-align: left; padding: 1.4rem 0 .25rem; font: 600 1.25rem/1.2 var(--cond); letter-spacing: .06em; color: var(--red); border-bottom: 1.5px solid var(--ink); }
+.cat span { position: sticky; left: 0; }
+tbody { scroll-margin-top: 4rem; }
+.s { display: inline-grid; place-items: center; min-width: 26px; height: 26px; font: 500 1.125rem/1 var(--cond); vertical-align: middle; }
+.s.S { background: radial-gradient(circle, var(--ink) 0 4.5px, transparent 5.2px); }
+.s.N { color: #757573; }
+.cell .s { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.cell { border: 0; background: none; width: 100%; height: 100%; min-height: 34px; cursor: pointer; display: grid; place-items: center; padding: 0; }
+.cell:hover { background: var(--ink); color: #fff; }
+.cell:focus-visible { outline-offset: -3px; }
+@media (pointer: coarse) { #table td, .cell { height: 44px; } }
+.empty { padding: 1.5rem 0; }
+#pop { position: fixed; z-index: 9; width: min(20rem, calc(100vw - 24px)); background: #fff; border-top: 5px solid var(--red); padding: .9rem 1rem; box-shadow: 0 6px 30px rgb(0 0 0 / .35); }
+#pop p { margin: 0 0 .5rem; } #pop ul { list-style: none; margin: 0 0 .5rem; padding: 0; } #pop a { display: inline-block; padding: .5rem 0; }
+#pop .x { min-height: 44px; padding: 0 1rem; background: #0c0c0c; color: #fff; border: 0; cursor: pointer; font: 500 1.125rem/1 var(--cond); }
+
+.pc article { padding: .9rem 0; border-bottom: 1px solid var(--line); scroll-margin-top: 1rem; }
+.pc article:target { border-left: 5px solid var(--red); padding-left: .9rem; }
+.pc h4 { font: 600 1.25rem/1.25 var(--cond); letter-spacing: .02em; }
+.pl { color: var(--mute); }
+.pt { list-style: none; display: flex; flex-wrap: wrap; gap: 0 1.1rem; padding: 0; margin: .25rem 0 .35rem; }
+.pt li { font: 600 1.125rem/1.4 var(--cond); }
+.D .pt li { color: var(--red); } .C .pt li { color: var(--sage); }
+.pt span { font-weight: 400; color: var(--mute); }
+.src { border-top: 1px solid var(--ink); padding-top: 1.5rem; }
+.src p { max-width: 72ch; margin-top: .6rem; }
+footer { background: #0c0c0c; color: #d9d9d7; padding: 1rem 0; }
+
+@media (max-width: 760px) {
+  .cover { padding: .85rem; min-height: 17rem; }
+  .dodge .lockup { padding: .5rem .65rem .6rem; align-self: stretch; }
+  .dodge .cn { letter-spacing: .04em; } .dodge .cn i { display: none; }
+  .chrysler .lockup { padding: .5rem .65rem; }
+  .chrysler .cy, .chrysler .cb { font-size: 1.0625rem; letter-spacing: .16em; } .chrysler .cn { font-size: 1rem; letter-spacing: .03em; }
+  .lineup { font-size: 1.0625rem; }
+  #years { grid-template-columns: repeat(6, 1fr); padding: 0; } #years span { min-height: 48px; }
+  .sum, .pkgs { grid-template-columns: 1fr; gap: 2rem; }
+  .sum > *, .pkgs > *, .sum > .C, .pkgs > .C { padding: 0; border: 0; }
+  table { --f: 11rem; min-width: calc(var(--f) + var(--n) * 4.9rem); }
+  .bn { width: 100%; padding-top: .35rem; }
+  .thead .bh th { padding-inline: .4rem; letter-spacing: .03em; } .thead .bh .C { letter-spacing: 0; }
+  .search, .jump { flex: 1 1 100%; max-width: none; }
+}
