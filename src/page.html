@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{desc}}">
+<link rel="icon" href="{{root}}assets/icon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="pl" href="{{plhref}}">
+<link rel="alternate" hreflang="en" href="{{enhref}}">
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link rel="stylesheet" href="https://fonts.bunny.net/css?family=barlow-condensed:400,500,600|barlow-semi-condensed:400,600|jost:300,400,500&display=swap">
+<link rel="stylesheet" href="{{root}}assets/style.css">
+</head>
+<body>
+<header>
+  <div class="top"><h1>{{h1}}</h1>
+  <nav class="lang" aria-label="{{langlabel}}"><a id="lpl" href="{{plhref}}" hreflang="pl" lang="pl"{{plcur}}>Polski</a><a id="len" href="{{enhref}}" hreflang="en" lang="en"{{encur}}>English</a></nav></div>
+  <div class="covers" id="covers">
+    <div class="cover dodge"><div class="lockup"><p class="cy yy"></p><p class="cn">Dodge <i aria-hidden="true">///</i> Grand Caravan</p></div><p class="lineup" id="lineD"></p></div>
+    <div class="cover chrysler" id="sideC"><div class="lockup"><p class="cy yy"></p><p class="cb">Chrysler</p><p class="tc" aria-hidden="true">T&amp;C</p><p class="cn">Town &amp; Country</p></div><p class="lineup" id="lineC"></p></div>
+  </div>
+  <fieldset class="years"><legend>{{pick}}</legend><div id="years"></div></fieldset>
+</header>
+
+<main>
+  <noscript><p class="note">{{noscript}}</p></noscript>
+
+  <section aria-labelledby="sumh">
+    <h2 id="sumh">{{sumh}} <span class="yr"></span></h2>
+    <p class="lead" id="sump">{{sump}}</p>
+    <div id="summary"></div>
+    <div id="note"></div>
+  </section>
+
+  <section aria-labelledby="tabh">
+    <h2 id="tabh">{{tabh}} <span class="yr"></span></h2>
+    <div class="trims" id="trims" role="group" aria-label="{{trims}}"></div>
+    <div class="tools">
+      <label class="search"><span>{{search}}</span><input type="search" id="q" placeholder="{{searchph}}" autocomplete="off"></label>
+      <label class="jump"><span>{{jump}}</span><select id="jump"></select></label>
+      <label class="switch"><input type="checkbox" id="diff"><i aria-hidden="true"></i><span>{{diff}}</span></label>
+    </div>
+    <ul class="legend" id="legend"></ul>
+    <p class="count" id="count" role="status"></p>
+    <div class="thead" id="thead" aria-hidden="true"><div id="theadin"></div></div>
+    <div class="scroll" id="scroll" tabindex="0" role="region" aria-labelledby="tabh"><div id="table"></div></div>
+  </section>
+
+  <section aria-labelledby="pkgh">
+    <h2 id="pkgh">{{pkgh}} <span class="yr"></span></h2>
+    <p class="lead">{{pkgp}}</p>
+    <div id="pkgs" class="pkgs"></div>
+  </section>
+
+  <section class="src" aria-labelledby="srch">
+    <h2 id="srch">{{srch}}</h2>
+    <p>{{src1}}</p>
+    <p>{{src2}}</p>
+    <p>{{src3}} {{src4}} <a href="https://www.auto-brochures.com/">auto-brochures.com</a>.</p>
+  </section>
+</main>
+<footer><p>{{foot}}</p></footer>
+<div id="pop" role="dialog" hidden></div>
+<script src="{{root}}assets/data.js"></script>
+<script src="{{root}}assets/app.js"></script>
+</body>
+</html>

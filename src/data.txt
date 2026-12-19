@@ -1,0 +1,1546 @@
+# S standard, O opcja, P w pakiecie, X opcja lub w pakiecie, - brak, . broszura nie podaje
+# "* a b c" = standard we wszystkich wersjach; "+Nazwa|kody|elementy" (element:0,2 = tylko te wersje)
+# "! EN | PL" = uwaga do rocznika
+@D2008|SE 24F,SE 24G,SE 24H,SXT 25K,SXT 25L,SXT 28M,SXT 28N
+* abs tipstart tilt airfront aircurt esc latch keyless dooralert tpms cloth
+e33 SSS----
+e38 ---SS--
+e40 -----SS
+blockheat OOOOOOO
+cruise -SSSSSS
+doorman SSS----
+doorpow -PPSSSS
+fog ---SSSS
+liftgate -PPOSSS
+mirman SS-----
+mirblack -PS----
+mirbody ---SS--
+mirchrome -----SS
+rackblack -PP-SSS
+sunroof ----OOO
+winfront1 SS-----
+winall -PSSSSS
+moldbody .PP....
+w16cov SSS----
+w16alu -PPSSSS
+w17alu ---OOOO
+ac1 S------
+ac3 -SSSS--
+acauto ----PSS
+conrear ---SSSS
+floorcon SSSS---
+conprem ---PSSS
+mats OSSSSSS
+homelink ---SSSS
+lswivel ---SSSS
+lflash ----SSS
+ldoorstor ----SSS
+visorlit ---SSSS
+mirdim ----PSS
+inv115 -PPSSSS
+remstart --S--SS
+shades ---PPSS
+shiftlea -PPSSSS
+stwlea -PPSSSS
+stwaudio -PPSSSS
+trip --SSSSS
+leather ----PPP
+lumbar -PPSSSS
+drv8 -PPSSSS
+pass8 ----PPP
+heatf ----SSS
+heat2 ----SSS
+bench2 SS-----
+stowngo -OSSSS-
+swivel -PPPPPS
+booster -OOOOOO
+pow3 -----OO
+benchchild OOO----
+radiocd SSSS---
+radiohdd -XXXSSS
+radionav -----OO
+siriustv ----OOS
+sirius -PPPXPS
+sp4 SSS----
+sp6 -PPSSS-
+sp9 ----PPS
+pedals --SSSSS
+parksense ----PSS
+camera -PPPSSS
+alarm ----PSS
+bt ----PSS
++Ambient Light Group|----SSS|ldoorstor doorcourt lflash
++Entertainment Group #1|-OO----|dvd1 sp6 wheadph inv115 sirius radiohdd camera
++Entertainment Group #2|---OOOS|dvd2 wheadph radiohdd sirius camera
++Family Value Group|---O---|conprem shades
++Flexible Seating Group|-OOOOOS|swivel table cloth
++Leather Interior Group|----O--|leather drv8 pass8 shades acauto
++Power and Remote Entry Group|-OO----|lumbar drv8 doorpow liftgate winall mirblack
++Premium Interior Group I|-----O-|leather sirius drv8 pass8
++Premium Interior Group II|------O|leather drv8 pass8
++Security Group|----OSS|mirdim alarm bt parksense
++Sound Group|----OOS|sp9 sirius
++Special Appearance Group|-OO----|shiftlea rackblack stwaudio stwlea w16alu moldbody
++Trailer Tow Prep Group|---OOOO|hdcool wiring loadlevel
+! Codes such as 24F or 28N are the factory order codes (Quick Order Packages) within a trim level. | Oznaczenia typu 24F czy 28N to fabryczne kody zamówienia (Quick Order Package), czyli odmiany w ramach wersji.
+@C2008|LX 24F,LX 24G,LX 24H,Touring 25K,Touring 25L,Touring 25M,Limited 28X
+* abs tipstart tilt grillebright airfront aircurt esc latch keyless dooralert tpms
+e33 SSS----
+e38 ---SSS-
+e40 ------S
+blockheat OOOOOOO
+cruise -SSSSSS
+loadlevel ---PPPP
+hblack SSS----
+hbody ---SSS-
+hbright ------S
+doorman SSS----
+doorpow -PPSSSS
+liftgate -PPSSSS
+fog ---SSSS
+headquad SSSSSS-
+headauto ---SSSS
+headhid ------S
+mirman SS-----
+mirblack -PS----
+mirbody ---SSS-
+mirchrome ----PPS
+moldbody SSSSSS-
+moldbright ------S
+sunroof -----OO
+rackblack -PPSSS-
+rackbright ------S
+winfront1 SS-----
+winall -PSSSSS
+w16cov SSS----
+w16alu -PPSSS-
+w17alu ---OOO-
+w17chrome ------S
+ac1 S------
+ac3 -SSSS--
+acauto -----SS
+conrear ---SSSS
+mats OSSSSSS
+homelink ---SSSS
+lswivel ---SSSS
+lflash ---SSSS
+ldoorstor ---SSSS
+visorlit ---SSSS
+mirdim ----PPS
+inv115 -PPSSSS
+remstart --S--SS
+shades ---PSSS
+shiftlea -PPSSSS
+stwlea -PPSSSS
+stwaudio -PPSSSS
+floorcon SSSS---
+conprem ---PSSS
+trip --SSSSS
+evic -----SS
+cloth SSSS---
+leather ----SS-
+leathersuede ------S
+lumbar -PPSSSS
+drv8 -PPSSSS
+pass8 ----SSS
+memory ------S
+heatf ---OSSS
+heat2 ---OSSS
+bench2 SS-----
+benchchild OO-----
+stowngo -OSSSSS
+swivel --PPPPP
+booster --OOOOO
+pow3 -----OO
+radiocd SSSS---
+radiohdd -XXXSSS
+radionav ----OOO
+siriustv ----OOP
+sirius -PPPSSS
+sp4 SSS----
+sp6 -PPSSS-
+sp9 ----PPS
+parksense ----PPS
+camera -PPPSSS
+pedals --SSSSS
+alarm ----PPS
+tpmsdisp -----SS
+bt ----PPX
++Entertainment Group #1|-OO----|dvd1 sp6 wheadph camera inv115 sirius radiohdd
++Entertainment Group #2|---OOS-|dvd2 sirius radiohdd wheadph camera
++Entertainment Group #3|------O|dvd2 wheadph siriustv
++Family Value Group|---O---|conprem shades
++Flexible Seating Group|--OOOOO|swivel table
++Leather Interior Group|----SS-|leather drv8 pass8 heatf heat2
++Power and Remote Entry Group|-OO----|lumbar drv8 doorpow liftgate mirblack winall
++Security Group|----OO-|mirchrome mirdim alarm bt parksense
++Sound Group|----OO-|sp9
++Special Appearance Group|-OO----|shiftlea rackblack stwaudio stwlea w16alu
++Trailer Tow Prep Group|---OOOO|hdcool wiring loadlevel
+! The brochure lists wheels for Touring as a whole. The 25M variant has 17" tires as standard. | Broszura podaje felgi dla całej wersji Touring. Odmiana 25M ma seryjnie opony 17".
+@D2009|SE 24E,SE 24F,SE 24G,SXT 25K/28K,SXT 28L
+* abs airfront aircurt esc latch keyless dooralert tpms floorcon mats radiocd stowngo
+e33 SSS--
+e38 ---S-
+e40 ---OS
+blockheat OOOOO
+cruise OSSSS
+doorman SSS--
+doorpow --PSS
+fog ---SS
+glasstint S----
+glass -SSSS
+liftgate --POS
+mirblack SSS--
+mirbody ---SS
+rackblack -OOSS
+sunroof ----O
+winfront1 S----
+winall -SSSS
+w16cov SSS--
+w16alu ---SS
+w17alu ---OO
+ac1 SS---
+ac3 -PSSS
+acauto ----P
+conrear ---SS
+conprem ---PP
+homelink ---SS
+lswivel ---SS
+lflash ----S
+visorlit ---SS
+mirdim ----P
+inv115 --PSS
+remstart --PPP
+shades ---PP
+shiftlea ---SS
+stwlea ---SS
+stwaudio ---SS
+trip --SS-
+evic ----S
+cloth SSSS-
+leather ----S
+lumbar ---SS
+drv8 ---SS
+pass8 ----S
+heatf ---PS
+heat2 ---PS
+swivel --PPP
+booster --OOO
+pow3 ----P
+benchchild -OO--
+radiohdd --OPO
+radionav ----O
+siriustv ----O
+sirius --PSS
+sp4 SSS--
+sp6 --PSS
+sp9 ----P
+pedals --PSS
+bsm ----P
+rcp ----P
+parksense ----P
+camera --PPS
+alarm ----P
+bt ----P
++Climate Group|-O---|ac3
++Entertainment Group #1|--O--|dvd1 sp6 wheadph inv115 sirius radiohdd camera
++Entertainment Group #2|---OO|dvd2 radiohdd wheadph camera
++Exterior Appearance Group|OOOOO|runbrd slush sills splash
++Family Value Group|---OO|remstart conprem shades
++Flexible Seating Group|--OOO|swivel table
++Heated Seat Group|---O-|heatf heat2
++Mopar Running Boards|OOOOO|runbrd
++Popular Equipment Group|--O--|remstart doorpow liftgate pedals
++Premium Group|----O|acauto wiprain pow3 sp9 bt mirdim
++Security Group|----O|mirdim alarm bt bsm rcp parksense
++Trailer Tow Prep Group|---OO|hdcool wiring loadlevel
+@C2009|LX 24E,LX 24F,Touring 25K,Touring 25L,Limited 28X
+* abs tipstart tilt grillebright airfront aircurt esc latch keyless dooralert tpms mats stowngo
+e33 SS---
+e38 --SS-
+e40 ----S
+blockheat OOOOO
+cruise OSSSS
+loadlevel --PPP
+hbody SSSS-
+hbright ----S
+doorman SS---
+doorpow -PSSS
+liftgate -PSSS
+fog --SSS
+headquad SSSS-
+headauto --SSS
+headhid ---PS
+mirblack SS---
+mirbody --SS-
+mirchrome ---PS
+moldbody SS---
+moldbright --SSS
+rackblack -OSS-
+rackbright ----S
+sunroof ---OO
+winfront1 S----
+winall -SSSS
+w16cov SS---
+w16alu --SS-
+w17alu --OO-
+w17chrome ----S
+ac1 S----
+ac3 -SSS-
+acauto ---PS
+conrear --SSS
+homelink --SSS
+lswivel --SSS
+lflash --SSS
+ldoorstor --SSS
+visorlit --SSS
+mirdim ---PS
+inv115 -PSSS
+remstart --PSS
+shades --PSS
+shiftlea --SSS
+stwlea --SSS
+stwaudio --SSS
+floorcon SSS--
+conprem --PSS
+trip -SS--
+evic ---SS
+cloth SSS--
+leather ---S-
+leathersuede ----S
+lumbar -PSSS
+drv8 -PSSS
+pass8 ---SS
+memory ----S
+heatf --PSS
+heat2 --PSS
+swivel -PPPP
+booster -OOOO
+pow3 ---PO
+radiocd SSS--
+radiohdd -PPSS
+radionav ---OO
+siriustv --OOP
+sirius -PSSS
+mopweb OOOOO
+sp4 SS---
+sp6 -PSS-
+sp9 ----S
+bsm ---PP
+parksense ---PS
+camera -PPSS
+pedals --SSS
+alarm ---PS
+tpmsdisp ---SS
+bt ---PP
++Entertainment Group #1|-O---|dvd1 sp6 wheadph camera inv115 sirius radiohdd
++Entertainment Group #2|--OS-|dvd2 sirius radiohdd wheadph camera
++Entertainment Group #3|----O|dvd2 wheadph siriustv
++Exterior Appearance Group|OOOOO|sills runbrd splash slush
++Family Value Group|--O--|conprem remstart shades
++Flexible Seating Group|-OOOO|swivel table
++Heated Seat Group|--O--|heatf heat2
++Power Convenience Group|-O---|lumbar drv8 doorpow liftgate
++Premium Group|---O-|acauto wiprain pow3 headhid headbeam bt mirdim w17alu ipod
++Safety Group|----O|bt bsm mirdim ipod
++Security Group|---O-|headauto mirchrome mirdim alarm bt ipod bsm parksense
++Trailer Tow Prep Group|---OO|hdcool wiring loadlevel
+! For Touring 25K the feature table links load-leveling suspension to the Trailer Tow Prep Group, but the package list does not offer that package on 25K. | W Touring 25K tabela wiąże samopoziomujące zawieszenie z Trailer Tow Prep Group, choć lista pakietów nie przewiduje go dla 25K.
+@D2010|SE 24E,SE 24G,Hero 25B,Hero 25R,SXT 25K/28K,SXT 28L,Crew 25D/28D
+* abs cruise tilt ac3 airfront aircurt esc latch keyless dooralert tpms floorcon mats stowngo headrest
+e33 SS-----
+e38 --SSS-S
+e40 ----OSO
+doorman SSSS---
+doorpow -P-PSSS
+fog ----SSS
+glasstint S------
+glass OSSSSSS
+liftgate -P-POSO
+mirblack SSSS---
+mirbody ----SSS
+rackblack OOSSSSS
+sunroof -----O-
+winfront1 S-S----
+winall -S-SSSS
+w16cov SS-----
+w16alu OOSSSS-
+w17alu ----OOS
+acauto -----P-
+conrear ----SSS
+conprem ----PPP
+homelink ----SSS
+lswivel ----SSS
+lflash -----S-
+visorlit ----SSS
+inv115 -P-PSSS
+shiftlea --SSSSS
+stwlea --SSSSS
+stwaudio --SSSSS
+trip -S-SS-S
+evic -----S-
+cloth SSSSS-S
+leather -----S-
+lumbar ----SSS
+drv8 ----SSS
+pass8 -----S-
+heatf ----PSP
+heat2 ----PSP
+booster -----O-
+radiocd SSSSSS-
+radiohdd -P-PPOS
+radionav -----O-
+siriustv -----O-
+sirius -P-SSSS
+sp4 SS-----
+sp6 -PSSSSS
+sp9 -----P-
+pedals -P-PSSS
+camera -P-PPPS
++Entertainment Group #1|-O-O---|dvd1 sp6 wheadph inv115 sirius radiohdd camera
++Entertainment Group #2|----OOO|dvd2 radiohdd wheadph camera
++Exterior Appearance Group|OOOOOOO|runbrd slush sills splash
++Family Value Group|----OOO|remstart conprem shades
++Flexible Seating Group|-----O-|swivel table
++Heated Seat Group|----O-O|heatf heat2
++Mopar Running Boards|OO--OO-|runbrd
++Popular Equipment Group|-O-O---|remstart doorpow liftgate pedals
++Premium Group|-----O-|acauto wiprain pow3 sp9 bt
++Security Group|-----O-|headauto alarm bt bsm rcp parksense
++Trailer Tow Prep Group|----OOO|hdcool wiring loadlevel
+! The brochure contradicts itself on Crew: the description names the 4.0L V6 as standard, while the table lists Crew with both the 3.8L (25D) and the 4.0L (28D). | Broszura jest niespójna przy wersji Crew: opis podaje seryjny silnik 4.0 V6, a tabela wymienia odmiany z 3.8 (25D) i 4.0 (28D).
+@C2010|LX 24F,Touring 25K,Touring 25L/28L,Limited 28X
+* abs cruise tilt airfront aircurt esc latch keyless tpms stowngo headrest
+e33 S---
+e38 -SS-
+e40 --OS
+doorman S---
+doorpow PSSS
+liftgate PSSS
+fog -SSS
+headquad SSS-
+headauto -SSS
+headhid --PS
+mirblack S---
+mirbody -SS-
+mirchrome --PS
+rackblack OSS-
+rackbright ---S
+sunroof --OO
+winfront1 S---
+winall PSSS
+w16cov S---
+w16alu -SS-
+w17alu -OO-
+w17chrome ---S
+ac3 SSS-
+acauto --PS
+conrear -SSS
+homelink -SSS
+lswivel -SSS
+lflash -SSS
+ldoorstor -SSS
+visorlit -SSS
+inv115 PSSS
+remstart -PSS
+shades -PSS
+stwlea -SSS
+stwaudio -SSS
+floorcon SS--
+conprem -PSS
+trip PS--
+evic --SS
+cloth SSS-
+leather -OO-
+leathersuede ---S
+lumbar PSSS
+drv8 PSSS
+pass8 --SS
+memory ---S
+heatf -PSS
+heat2 -PSS
+swivel PPPP
+booster --OO
+pow3 --PO
+radiocd SS--
+radiohdd PPSS
+radionav --OO
+siriustv -OOP
+sirius PSSS
+sp4 S---
+sp6 PSS-
+sp9 ---S
+bsm --PP
+rcp --PP
+parksense --PS
+camera PPSS
+pedals -SSS
+alarm --PS
+tpmsdisp --SS
++Entertainment Group #1|O---|dvd1 sp6 wheadph camera inv115 sirius radiohdd
++Entertainment Group #2|-OS-|dvd2 radiohdd camera
++Entertainment Group #3|---O|dvd2 wheadph siriustv
++Family Value Group|-O--|conprem remstart shades
++Flexible Seating Group|OOOO|swivel table
++Heated Seat Group|-O--|heatf heat2
++Power Convenience Group|O---|lumbar drv8 doorpow liftgate winall trip
++Premium Group|--O-|acauto wiprain pow3 headhid headbeam bt w17alu
++Safety Sphere Group|---O|bt bsm rcp
++Security Group|--O-|headauto mirchrome alarm bt bsm rcp parksense
++Trailer Tow Prep Group|--OO|hdcool wiring loadlevel
+! Upholstery comes from the fabric guide, which covers Touring as a whole (cloth or leather). Swivel 'n Go follows the package list; the feature table shows it only for 25L/28L and Limited. | Tapicerka pochodzi z tabeli materiałów, która opisuje Touring łącznie (materiał lub skóra). Swivel 'n Go podano według listy pakietów; tabela cech pokazuje je tylko dla 25L/28L i Limited.
+@D2011|Express,Mainstreet,Crew,R/T
+* e36 abs cruise hbody tilttel stwaudio esc keyless tpms fueleco airfront aircurt airside airknee stowngo headrest
+blockheat OOOO
+beltblack SS-S
+beltbright --S-
+mirblack S---
+mirbody -SSS
+w16cov S---
+w16alu -S--
+w17alu --S-
+w17pol ---S
+rackblack OO-O
+rackbright --S-
+winfront1 S---
+winall PSSS
+doorpow -PSS
+liftgate -POO
+pedals -PSS
+alarm -PPP
+remstart -PPP
+fog --SS
+grillebody ---S
+suspPerf ---S
+loadlevel --XX
+conprem -OOO
+consuper --SS
+ac3 SS--
+acauto --SS
+conrear --SS
+homelink --SS
+lambient --SS
+ldoorstor --SS
+lswivel --SS
+visorlit --SS
+inv115 -PSS
+shiftlea PPSS
+stwlea PPSS
+evic --SS
+cloth SSS-
+leatherperf ---S
+drv8 --SS
+pass8 ---S
+heatf --PP
+heat2 --PP
+stwheat --PP
+shades --PP
+lflash --PP
+wiprain --PP
+headauto --PP
+parksense --PP
+bsm --PP
+rcp --PP
+bt --PP
+radiocd SS--
+radiohdd -XSS
+radionav --XX
+sirius XXSS
+sp9 --OS
++Driver Convenience Group|--OO|stwheat heatf bt
++Entertainment Group #1|-OOO|dvd1:1 dvd2:2,3 wheadph inv115 sirius radiohdd:1 radionav:2,3
++Exterior Appearance Group|OOOO|sills runbrd splash mopmats
++Mopar Running Boards|OOOO|runbrd
++Passenger Convenience Group|--OO|shades heat2 lflash
++Power Convenience Group|-O--|doorpow liftgate pedals
++Power Window Group|O---|winall
++Safety Sphere Group|--OO|wiprain headauto parksense bsm rcp
++Security Group|-OOO|alarm remstart
++Trailer Tow Prep Group|--OO|hdcool wiring loadlevel
++Uconnect Hands-Free Group|OO--|shiftlea stwlea mirdim sirius
+! This brochure has no feature table, only equipment lists that build on the lower trim. R/T was announced as late availability (spring 2011). | Ta broszura nie ma tabeli, tylko listy wyposażenia narastające względem niższej wersji. R/T zapowiedziano na wiosnę 2011.
+@C2011|Touring,Touring-L,Limited
+* e36 abs cruise suspTour tipstart beltbright moldbright doorpow liftgate fog glass grillebright headauto headbeam spare winall wiprain acauto conrear mats homelink lambient lswivel lflash ldoorstor mirdim visorlit inv115 shiftlea tilttel stwlea stwaudio evic drv8 lumbarp stowngo sirius headrest airfront airside aircurt airknee bsm rcp latch esc parksense camera pedals keyless dooralert tpmsdisp
+blockheat OOO
+hdcool PPP
+loadlevel XXX
+hbody SS-
+hbright PPS
+headquad SS-
+headhid --S
+mirbody S--
+mirchrome -SS
+mirmem --S
+rackblack SS-
+rackbright --S
+sunroof -OO
+w16alu S--
+w17alu -S-
+w17chrome --S
+remstart PSS
+shades PSS
+stwheat PPS
+conprem SSO
+consuper --S
+cloth S--
+leather -S-
+leathersuede --S
+pass8 -SS
+memory --S
+heatf PSS
+heat2 PPS
+fixedbuck -OO
+pow3 -OO
+radiohdd SS-
+radionav OOS
+siriustv -OS
+sp6 SS-
+sp9 --S
+dvd1 P--
+dvd2 -PS
+kng OOS
+alarm PSS
+bt PPS
+mopweb OOO
++Driver Convenience Group|OO-|stwheat heatf:0 heat2:1 bt
++Entertainment Group #1|O--|dvd1 wheadph inv115
++Entertainment Group #2|-O-|dvd2 wheadph
++Entertainment Group #3|--S|dvd2 wheadph siriustv
++Exterior Appearance Group|OOO|mopmats sills runbrd splash
++Mopar Running Boards|OOO|runbrd
++Passenger Convenience Group|O--|shades heat2
++SafetyTec Package|SSS|wiprain headbeam tpmsdisp parksense bsm rcp
++Security Group|O--|alarm remstart
++Trailer Tow Group|OOO|hdcool wiring loadlevel hitch
+@D2012|AVP,SE,SXT,Crew,R/T
+* e36 abs cruise stowngo esc airfront aircurt airside airknee headrest keyless tilttel stwaudio dooralert fueleco
+blockheat OOOOO
+w16cov SS---
+w16alu --S--
+w17alu ---SS
+winfront1 SS---
+winall --SSS
+mirblack SS---
+mirbody --SSS
+radiocd SSS--
+sp4 S....
+sp9 ---OS
+ac2 S----
+ac3 -SS--
+acauto ---SS
+hblack S----
+hbody -SSSS
+moldblack S----
+moldbody -SSSS
+mats -SSSS
+floorcon -S---
+glass -SSSS
+doorpow --SSS
+liftgate --SSS
+pedals --SSS
+consuper --SSS
+rackblack --S-O
+rackbright ---S-
+radiohdd --OSS
+radionav ---OO
+camera --.SS
+lflash ---SS
+alarm --PSS
+remstart --PSS
+lambient ---SS
+drv8 --OSS
+lumbarp ---SS
+stwlea ---SS
+shiftlea ---SS
+sirius --OSS
+homelink ---SS
+evic ---SS
+conrear ---SS
+beltbright ---S-
+cloth SSSS-
+leatherperf ----S
+suspPerf ----S
+loadlevel ---OO
+mopweb OOOOO
++Crew Value Package|---S-|w17alu radiohdd camera rackbright lflash
++Driver Convenience Group|---OO|
++Entertainment Group #1|--OOO|
++Power Convenience Group|--S--|doorpow liftgate pedals
++SE Plus Group|-O---|
++Safety Sphere Group|---OO|
++Security Group|--OSS|alarm remstart
++Trailer Tow Group|---OO|
++Uconnect Hands-Free Group|-OO--|
+! This brochure has only equipment lists that build on the lower trim, and it names several packages without listing what they contain. | Ta broszura podaje tylko listy narastające względem niższej wersji, a kilka pakietów wymienia bez opisu zawartości.
+@C2012|Touring,Touring-L,Limited
+* e36 abs cruise hdcool fueleco suspTour tipstart doorpow liftgate fog glass grillebright headauto beltbright moldbright spare winall acauto conrear mats homelink lambient lswivel lflash ldoorstor mirdim visorlit inv115 shiftlea tilttel stwaudio drv8 pass8 lumbarp stowngo sirius headrest airfront aircurt airside airknee latch esc camera pedals rcp keyless dooralert bt
+blockheat OOO
+loadlevel PPP
+hbody SS-
+hbright PPS
+headquad SS-
+headhid --S
+headbeam PSS
+mirbody S--
+mirchrome -SS
+mirmem --S
+rackblack SS-
+rackbright --S
+sunroof -OP
+w16alu O--
+w17alu SS-
+w17pol -PS
+wiprain PSS
+remstart PSS
+shades -SS
+stwlea SS-
+stwwood --S
+stwheat PPS
+conprem SSO
+consuper -OS
+evic PSS
+cloth O--
+leather SS-
+leathersuede --S
+memory --S
+heatf PPS
+heat2 -PS
+fixedbuck -OO
+pow3 -PP
+radiohdd SS-
+radionav OOS
+sp6 SS-
+sp9 --S
+dvd1 SS-
+dvd2 -PS
+bsm PSS
+kng PPS
+parksense PSS
+alarm PSS
+tpms S--
+tpmsdisp PSS
+mopweb OOO
++Driver Convenience Group|OO-|alarm:0 stwheat heatf heat2:1 remstart:0 kng hbright bt
++Entertainment Group #1|SS-|dvd1 wheadph
++Entertainment Group #2|-OS|dvd2 wheadph
++Luxury Group|--O|sunroof pow3 loadlevel
++Premium Group|-O-|pow3 loadlevel w17pol
++SafetyTec Package|OSS|wiprain headbeam tpmsdisp parksense bsm rcp evic
++Trailer Tow Group|OOO|wiring hitch loadlevel
+! Leather is standard on Touring here; cloth is a separate option. | W tym roczniku Touring ma skórę w standardzie, a tapicerka materiałowa jest osobną opcją.
+@D2013|AVP,SE,SXT,Crew,R/T
+* e36 abs cruise esc airfront aircurt airside airknee headrest sway keyless tilttel stwaudio fueleco
+blockheat OOOOO
+bench2 S----
+stowngo OSSSS
+winfront1 SS---
+winall -PSSS
+mirblack SS---
+mirbody -PSSS
+ac2 S----
+ac3 -SS--
+acauto ---SS
+radiocd SSS--
+sp4 S----
+sp6 -SSS-
+sp9 ---OS
+hblack S----
+hbody -SSSS
+moldblack S----
+moldbody -SSSS
+floorcon -S---
+glass -SSSS
+mats -SSSS
+w16cov SS---
+w17alu -XSS-
+w17dark ----S
+sirius XXXSS
+bt PPPPP
+mirdim PPPPP
+stwlea PPPSS
+shiftlea PPPSS
+doorpow --SSS
+liftgate --SSS
+pedals --SSS
+consuper --SSS
+rackblack --S-O
+rackbright ---S-
+alarm --PSS
+remstart --PSS
+dvd1 --PPP
+dvd2 --PPP
+bluray --PPP
+radiohdd --XSS
+radionav --OOO
+camera --PSS
+inv115 --PSS
+drv8 --OSS
+lumbarp --OSS
+conprem --OO-
+fog ---SS
+beltbright ---S-
+lambient ---SS
+evic ---SS
+conrear ---SS
+lflash ---SS
+homelink ---SS
+cloth SSSS-
+leatherperf ----S
+grillebody ----S
+suspPerf ----S
+loadlevel ---XX
+stwheat ---PP
+heatf ---PP
+heat2 ---PP
+shades ---PP
+wiprain ---PP
+headauto ---PP
+parksense ---PP
+bsm ---PP
+rcp ---PP
+mopweb OOOOO
++Driver Convenience Group|---OO|stwheat shades heatf heat2 mirdim bt
++Entertainment Group #1|--OOO|dvd1 wheadph inv115:2 sirius:2 radiohdd:2 camera:2
++Entertainment Group #4|--OOO|dvd1 wheadph hdmi inv115:2 sirius:2 radiohdd:2 camera:2
++Entertainment Group #5|--OOO|dvd2 bluray wheadph hdmi inv115:2 sirius:2 radiohdd:2 camera:2
++SE Plus Group|-O---|mirbody winall w17alu
++Safety Sphere Group|---OO|wiprain headauto parksense bsm rcp
++Security Group|--O--|alarm remstart
++Trailer Tow Group|---OO|wiring hitch loadlevel
++Uconnect Hands-Free Group|OOO--|shiftlea stwlea mirdim bt sirius
+! This brochure has no feature table, only equipment lists that build on the lower trim. | Ta broszura nie ma tabeli, tylko listy wyposażenia narastające względem niższej wersji.
+@C2013|Touring,Touring-L,Limited
+* e36 abs cruise hdcool fueleco suspTour tipstart doorpow liftgate fog glass grillebright headauto beltbright moldbright spare winall acauto conrear evic mats homelink lambient lswivel lflash ldoorstor mirdim visorlit inv115 shiftlea tilttel stwaudio stowngo sirius headrest airfront aircurt airside airknee latch esc camera keyless dooralert bt
+blockheat OOO
+loadlevel PPP
+hbody SS-
+hbright PPS
+headquad SS-
+headhid --S
+headbeam PSS
+mirbody S--
+mirchrome -SS
+mirfold -PS
+mirmem --S
+rackblack SS-
+rackbright --S
+sunroof -OP
+w17alu SS-
+w17pol -PS
+wiprain PSS
+remstart -PS
+shades OSS
+stwlea SS-
+stwwood --S
+stwheat PPS
+conprem SSO
+consuper -OS
+cloth O--
+leather S--
+leatherperf -S-
+leathersuede --S
+drv8 SPS
+pass8 -PS
+lumbarp SPS
+memory --S
+heatf -PS
+heat2 -PS
+fixedbuck -OO
+pow3 -PP
+radiohdd SS-
+radionav OOS
+sp6 SS-
+sp9 --S
+dvd1 SS-
+dvd2 -PS
+bsm PSS
+kng -PS
+parksense PSS
+pedals -PS
+rcp PSS
+alarm -PS
+tpms S--
+tpmsdisp PSS
+mopweb OOO
++Driver Convenience Group|-O-|alarm stwheat drv8 pass8 lumbarp heatf heat2 remstart kng hbright pedals
++Entertainment Group #1|SS-|dvd1 wheadph
++Entertainment Group #2|-OS|dvd2 wheadph
++Entertainment Group #4|SS-|dvd1 inv115 wheadph hdmi
++Entertainment Group #5|-OS|dvd2 bluray inv115 wheadph hdmi
++Luxury Group|--O|sunroof pow3 loadlevel
++Premium Group|-O-|pow3 loadlevel mirfold w17pol
++SafetyTec Package|OSS|wiprain headbeam tpmsdisp parksense bsm rcp
++Trailer Tow Group|OOO|wiring hitch loadlevel
+! The table marks the heated steering wheel and bright handles as "in a package" on Touring, although the Driver Convenience Group is listed for Touring-L only. | Tabela oznacza podgrzewaną kierownicę i chromowane klamki w Touring jako „w pakiecie”, choć Driver Convenience Group przewidziano tylko dla Touring-L.
+@D2014|AVP,SE,SE 30th,SXT,SXT 30th,R/T
+* e36 abs cruise esc airfront aircurt airside airknee headrest sway keyless tilttel stwaudio fueleco
+w17cov SS----
+w17alu -O-S--
+w17pol ----S-
+w17dark -PSPPS
+hblack S-----
+hbody -SSSSS
+moldblack S-----
+moldbody -SSSSS
+bench2 S-----
+stowngo OSSSSS
+winfront1 SS----
+winall -PSSSS
+mirblack SS-...
+mirbody --S...
+ac2 S-----
+ac3 -SSSS-
+acauto -----S
+radiocd SSSSS-
+sp4 S-----
+sp6 -SSSS-
+sp9 -----S
+glass -SSSSS
+mats -SSSSS
+floorcon -SS---
+doorpow ---SSS
+liftgate ---SSS
+consuper ---SSS
+pedals ---SSS
+rackblack ---S-O
+rackbright ----S-
+bt PPSPSS
+sirius XXSXSS
+mirdim PPSPSS
+stwlea PPSPSS
+shiftlea PPSPSS
+dvd1 -PPPPP
+dvd2 ---PPP
+bluray ---PPP
+fog ---PS.
+headauto ----SS
+beltbright ----S-
+drv8 ---OSS
+pass8 -----S
+cloth SSSS--
+leatherette ----S-
+leatherperf -----S
+radiohdd -PPXXS
+camera -PPXXS
+radionav ---OOO
+headbezel -PPPPS
+grillebody -----S
+grillegloss -PPPP-
+suspPerf -----S
+conrear -----S
+visorlit -----S
+inv115 -PPPPS
+evic -----S
+lambient ----PS
+lswivel -----S
+ldoorstor -----S
+lflash -----S
+homelink -----S
+remstart ---PPS
+alarm ---PPS
+loadlevel -----P
+stwheat ----PP
+heatf ----PP
+heat2 -----P
+shades ----PP
+wiprain -----P
+parksense -----P
+bsm -----P
+rcp -----P
+spare OOOOOO
+mopweb OOO.OO
++Blacktop Package|-OOOO-|w17dark grillegloss headbezel blackint stwlea shiftlea fog:3
++Driver Convenience Group|----OO|heatf heat2:5 stwheat shades mirdim bt:5 lambient:4
++Dual-DVD/Blu-ray Entertainment Group|---OOO|dvd2 bluray wheadph hdmi inv115:3,4 sirius:3 radiohdd:3,4 camera:3,4
++Mobility Prep Group|OO-OOO|del2
++Power Window Group|-O----|winall
++Safety Sphere Group|-----O|parksense bsm rcp wiprain headauto
++Security Group|---OOS|alarm remstart
++Single-DVD Entertainment Group|-OOOOO|dvd1 radiohdd camera sirius hdmi inv115 wheadph
++Trailer Tow Group|-----O|hitch loadlevel
++Uconnect Hands-Free Group|OOSOSS|shiftlea stwlea bt sirius mirdim
+! No feature table in this brochure, only lists that build on the lower trim. 30th means the 30th Anniversary Edition. | Broszura nie ma tabeli, tylko listy narastające względem niższej wersji. 30th to edycja na 30-lecie modelu.
+@C2014|Touring,S,Touring-L,30th Anniversary,Limited
+* e36 abs cruise hdcool fueleco tipstart doorpow liftgate fog glass headauto inflator winall acauto conrear evic mats homelink lambient lswivel lflash ldoorstor mirdim visorlit inv115 shiftlea tilttel stwaudio drv8 lumbarp stowngo sirius headrest airfront aircurt airside airknee latch esc camera keyless dooralert bt
+suspTour S.SSS
+blockheat OOOOO
+loadlevel PPPPP
+hbody SSSS-
+hbright --PSS
+grillebright S-SSS
+grillebc -S---
+headquad SSSS-
+headbezel -S---
+headhid ----S
+headbeam PPSSS
+mirbody SS---
+mirchrome --SSS
+mirmem ----S
+rackblack S-SS-
+rackbright ----S
+sunroof --OOP
+spare OOOOO
+w17alu S-S--
+w17dark -S---
+w17pol --PSS
+wiprain PPSSS
+remstart --SSS
+shades OOSSS
+stwlea SSSS-
+stwwood ----S
+stwheat --PSS
+conprem S-S-O
+consuper -SOSS
+cloth O----
+leather SS---
+leatherperf --S--
+leathersuede ---SS
+pass8 --SSS
+memory ----S
+heatf --PSS
+heat2 --PSS
+fixedbuck --O-O
+pow3 --PSP
+radiohdd SSSS-
+radionav OOOOS
+sp6 SSSS-
+sp9 ----S
+dvd1 S-SS-
+dvd2 -SPPS
+bluray -SPPS
+bsm PPSSS
+parksense PPSSS
+rcp PPSSS
+pedals --PSS
+kng --PSS
+alarm --SSS
+tpmsdisp PPSSS
+mopweb OOOOO
++Driver Convenience Group|--OS-|alarm stwheat pedals hbright heatf heat2 remstart kng
++Dual-DVD/Blu-ray Entertainment Group|-SOOS|dvd2 bluray hdmi
++Luxury Group|----O|sunroof pow3 loadlevel
++Premium Group|--OOS|pow3 loadlevel w17pol
++SafetyTec Package|OOSSS|wiprain headbeam tpmsdisp:0,1 parksense bsm rcp
++Single-DVD Entertainment Group|S-SS-|dvd1 hdmi
++Trailer Tow Group|OOOOO|hitch loadlevel
+! On Limited the brochure lists the Premium Group as standard, yet marks the power 3rd row and load-leveling suspension it contains as available in a package. | W wersji Limited broszura podaje Premium Group jako standard, a zarazem oznacza zawarte w nim elektrycznie składany 3. rząd i samopoziomujące zawieszenie jako dostępne w pakiecie.
+@D2015|AVP,SE,SE Plus,SXT,SXT Plus,R/T
+* e36 abs cruise esc airfront aircurt airside airknee sway keyless tilttel stwaudio fueleco drl
+w17cov SS----
+w17alu ---S--
+w17pol ----S-
+w17dark -PSPPS
+hblack S-----
+hbody -SSSSS
+moldblack S-----
+moldbody -SSSSS
+bench2 S-----
+stowngo OSSSSS
+winfront1 SS----
+winall -OSSSS
+mirblack SS----
+mirbody --SSSS
+ac2 S-----
+ac3 -SSSS-
+acauto ----PS
+radiocd SSSSS-
+sp4 S-----
+sp6 -SSSS-
+sp9 -----S
+glass -SSSSS
+mats -SSSSS
+floorcon -SS---
+doorpow ---SSS
+liftgate ---SSS
+consuper ---SSS
+rackblack ---S-O
+rackbright ----S-
+bt PPSPSP
+sirius XXSXSP
+mirdim PPSPSP
+stwlea PPSPS.
+shiftlea PPSPS.
+dvd1 -PPPPP
+dvd2 ---PPP
+bluray ---PPP
+fog ---PS.
+headauto ----SS
+beltbright ----S-
+drv8 ---OSS
+pass8 -----S
+cloth SSSS--
+leathersuede ----S-
+leather -----S
+radiohdd -PPXXS
+camera -PPXXS
+radionav ---OOO
+headbezel -PPPPS
+grillebody -----S
+grillegloss -PPPP-
+suspPerf -----S
+conrear ----PS
+visorlit ----PS
+inv115 -PPPPS
+evic -----S
+lambient ----PS
+lswivel ----PS
+ldoorstor ----PS
+homelink ----PS
+remstart ---PPS
+alarm ---PPS
+loadlevel -----P
+stwheat ----PP
+heatf ----PP
+heat2 -----P
+shades ----PP
+wiprain -----P
+parksense -----P
+bsm -----P
+rcp -----P
+spare OOOOO.
+mopweb .OOOOO
++Blacktop Package|-OOOO-|w17dark grillegloss headbezel fog:3 blackint stwlea shiftlea
++Driver Convenience Group|----OO|heatf heat2:5 stwheat shades mirdim:5 bt:5 conrear:4 lambient:4 lswivel:4 visorlit:4 acauto:4 homelink:4 ldoorstor:4
++Dual-DVD/Blu-ray Entertainment Group|---OOO|dvd2 bluray wheadph hdmi inv115:3,4 sirius:3 radiohdd:3,4 camera:3,4
++Mobility Prep Group|---OOO|del2
++Safety Sphere Group|-----O|parksense bsm rcp wiprain
++Security Group|---OOS|alarm remstart
++Single-DVD Entertainment Group|-OOOOO|dvd1 radiohdd camera sirius hdmi inv115 wheadph
++Trailer Tow Group|-----O|hitch loadlevel
++Uconnect Hands-Free Group|OOSOS-|stwlea shiftlea bt sirius mirdim
+! This brochure has no feature table, only equipment lists that build on the lower trim. | Ta broszura nie ma tabeli, tylko listy wyposażenia narastające względem niższej wersji.
+@C2015|LX,Touring,S,Touring-L,Limited,Limited Platinum
+* e36 abs cruise hdcool fueleco tipstart doorpow liftgate glass beltbright winall conrear homelink lambient lswivel ldoorstor mirdim visorlit inv115 shiftlea tilttel stwaudio stowngo sirius headrest airfront aircurt airside airknee latch esc camera keyless dooralert bt
+blockheat OOOOOO
+suspTour SS-SSS
+suspPerf --S---
+loadlevel PPPPPP
+hbody SSSSS-
+hbright ----SS
+fog -SSSSS
+grillebright SS-SSS
+grillebc --S---
+headbezel --S---
+headquad SSSSS-
+headhid -----S
+headauto -SSSSS
+headbeam -PPSSS
+mirbody SSS---
+mirchrome ---SSS
+mirfold ---PSS
+mirmem -----S
+moldbody S-----
+moldbright -SSSSS
+rackblack SS-S--
+rackbright ----SS
+sunroof -O-OOS
+inflator SSSSS-
+spare OOOOOS
+w17alu SS-S--
+w17dark --S---
+w17pol ----SS
+wiprain -PPSSS
+ac3 S-----
+acauto -SSSSS
+evic -SSSSS
+mats OOOOOO
+shades -OOSSS
+stwlea SSSSS-
+stwwood -----S
+stwheat -PPPSS
+conprem -S-S-O
+consuper --SOSS
+cloth -O----
+leather SSS---
+leatherperf ---S--
+leathersuede ----SS
+drv8 OSSSSS
+lumbarp OSSSSS
+pass8 ---SSS
+memory -----S
+heatf -PPPSS
+heat2 --PPSS
+fixedbuck ---O-O
+pow3 ---PSS
+radiohdd SSSS--
+radionav -OOOSS
+sp6 SSSSS-
+sp9 -----S
+dvd1 -S-SS-
+dvd2 --SOOS
+bluray --SOOS
+bsm -PPSSS
+parksense -PPSSS
+rcp -PPSSS
+pedals -----S
+tpms SSS---
+tpmsdisp -PPSSS
+mopweb -OOOOO
++Driver Convenience Group|-OOO--|stwheat heatf heat2:2,3
++Dual-DVD/Blu-ray Entertainment Group|--SOOS|dvd2 bluray hdmi wheadph
++Premium Group|---OSS|pow3 mirfold mirchrome
++SafetyTec Package|-OOSSS|wiprain headbeam tpmsdisp parksense bsm rcp
++Single-DVD Entertainment Group|-S-SS-|dvd1 hdmi wheadph
++Trailer Tow Group|-OOOOO|hitch loadlevel
+@D2016|AVP,SE,SE Plus,SXT,SXT Plus,R/T
+* e36 abs cruise hdcool fueleco tipstart drl headquad keyless tilttel stwaudio headrest airfront aircurt airside airknee latch esc tpms sway
+remstart ---PPS
+loadlevel PP-P-P
+suspPerf -----S
+suspTour SSSSS-
+hblack S-----
+hbody -SSSSS
+doorman SSS---
+doorpow ---SSS
+fog ---PSS
+glass -SSSSS
+glasstint S-----
+grillebb SSSSS-
+grillebody -----S
+grillegloss --PPP-
+headauto ----SS
+headbezel --PPPS
+liftgate ---SSS
+mirblack SS----
+mirbody --SSSS
+moldblack S-----
+moldbody -SSSSS
+rackblack ---S-O
+rackbright ----S-
+inflator SSSSS-
+spare OOOOOS
+winfront1 SS----
+winall -PSSSS
+wiprain -----P
+w17cov SS----
+w17alu ---S--
+w17pol ----S-
+w17dark --SPPS
+ac2 S-----
+ac3 -SSSS-
+acauto ----PS
+mats -SSSSS
+homelink ----PS
+ldoorstor ----PS
+lambient ----PS
+lswivel ----PS
+conrear ----PS
+mirdim PPSPSP
+visorlit ----PS
+inv115 -PPPPS
+shades ---OXP
+shiftlea PPSPSS
+stwheat ----PP
+stwlea PPSPSS
+floorcon -SSS--
+consuper ---SSS
+evic -----S
+cloth SSSS--
+leatherette ----S-
+leatherperf -----S
+lumbarp ---PSS
+drv8 ---OSS
+pass8 -----S
+heat2 -----P
+heatf ----PP
+bench2 S-----
+stowngo OSSSSS
+sirius PPSXSS
+sp4 S-----
+sp6 -SSSS-
+sp9 -----S
+radiocd SSSSS-
+radiohdd -P.XXS
+radionav ---OOO
+bsm -----P
+rcp -----P
+parksense -----P
+camera -PPPPS
+alarm ---PPS
+bt PPSPSP
++Blacktop Package|--OOO-|shiftlea stwlea roofdel:3 blackint fog:3 headbezel scuff grillegloss w17dark
++Driver Convenience Group|----OO|conrear visorlit acauto homelink stwheat heatf heat2:5 shades lambient lswivel ldoorstor bt:5
++Dual-DVD/Blu-ray Entertainment Group|----OO|dvd2 bluray inv115 wheadph hdmi
++Mobility Prep Group|OO-O--|del2 loadlevel
++Power Window Group|-O----|winall
++Safety Sphere Group|-----O|wiprain parksense bsm rcp
++Security Group|---OOS|alarm remstart
++Single-DVD Entertainment Group|-OOOOO|dvd1 inv115 wheadph hdmi sirius:1,3 radiohdd:1,3 camera:1,3
++Trailer Tow Group|-----O|wiring hitch loadlevel
++Uconnect Hands-Free Group|OOSOS-|shiftlea mirdim stwaudio bt sirius stwlea
+@C2016|LX,Touring,S,Touring-L,Limited,Limited Platinum
+* e36 abs cruise hdcool fueleco tipstart doorpow liftgate glass beltbright winall conrear homelink lambient lswivel ldoorstor mirdim visorlit inv115 shiftlea tilttel stwaudio stowngo sirius headrest airfront aircurt airside airknee latch esc camera keyless dooralert bt sway
+blockheat OOOOOO
+suspTour SSSSSS
+suspPerf --S---
+loadlevel PPPPPP
+hbody SSSS--
+hbright -P-PSS
+fog -SSSSS
+grillebright SS-SSS
+grillebc --S---
+headbezel --S---
+headquad SSSSS-
+headhid -----S
+headauto -SSSSS
+headbeam -PPSSS
+mirbody SSS---
+mirchrome ---SSS
+mirfold ----SS
+mirmem -----S
+moldbody S-----
+moldbright -SSSSS
+rackblack SS-S--
+rackbright ----SS
+sunroof -O-XOS
+inflator SSSSS-
+spare OOOOOS
+w17alu SS-S-S
+w17dark --S---
+w17pol ----S-
+wiprain -PPSSS
+remstart -P-SSS
+ac3 S-----
+acauto -SSSSS
+evic -SSSSS
+mats OOOXOO
+shades -OXSSS
+stwlea SSSSS-
+stwwood -----S
+stwheat -PPPSS
+conprem SS-S-O
+consuper --SOSS
+cloth -O----
+leather SSS---
+leatherperf ---S--
+leathersuede ----SS
+drv8 OSSSSS
+lumbarp OSSSSS
+pass8 ---SSS
+memory -----S
+heatf -PPPSS
+heat2 --PPSS
+fixedbuck ---O-O
+pow3 ----SS
+radiohdd SSSS--
+radionav -OOOSS
+sp6 SSSSS-
+sp9 -----S
+dvd1 -S-SS-
+dvd2 --SOOS
+bluray --SOOS
+bsm -PPSSS
+parksense -PPSSS
+rcp -PPSSS
+pedals -----S
+kng -P-PSS
+alarm -P-SSS
+tpms SSS---
+tpmsdisp -PPSSS
+mopweb -OOOOO
++Anniversary Edition|---O--|anniv mats sunroof stwheat heatf heat2 kng
++Driver Convenience Group|-OOO--|stwheat heatf heat2:2,3 alarm:1 remstart:1 kng:1,3 hbright:1,3 shades:2
++Dual-DVD/Blu-ray Entertainment Group|--SOOS|dvd2 bluray hdmi wheadph
++SafetyTec Package|-OOSSS|wiprain headbeam tpmsdisp parksense bsm rcp
++Single-DVD Entertainment Group|-S-SS-|dvd1 hdmi wheadph
++Trailer Tow Group|-OOOOO|hitch loadlevel
+! Final model year of the Town & Country. | Ostatni rocznik modelu Town & Country.
+@D2017|SE,SE Plus,SXT,GT
+* e36 abs cruise hdcool fueleco tipstart hbody glass drl headquad moldbody keyless tilttel stwaudio winall headrest camera airfront aircurt airside airknee latch esc tpms sway
+blockheat OOOO
+remstart --SS
+loadlevel P-PP
+suspPerf ---S
+suspTour SSS-
+beltblack SS-S
+beltbright --S-
+doorman SS--
+doorpow --SS
+fog --SS
+grillebb S-S-
+grillebody ---S
+grillegloss -SP-
+headauto --SS
+headbezel -SPS
+liftgate --SS
+mirblack S---
+mirbody -SSS
+rackblack OOOO
+rackbright --S-
+inflator SSS-
+spare OOOO
+w17cov S---
+w17pol --S-
+w17dark -SPS
+acauto --PS
+ac3 SSS-
+mats OSSS
+ldoorstor --PS
+lambient --PS
+lswivel --PS
+conrear --PS
+mirdim PSSS
+visorlit --PS
+inv115 PPPS
+shades --XS
+shiftlea PSSS
+stwheat --PS
+stwlea PSSS
+floorcon -S--
+consuper --SS
+evic ---S
+homelink --PS
+cloth SS--
+leathersuede --S-
+leatherperf ---S
+bench2 S---
+stowngo OSSS
+drv8 --SS
+pass8 ---S
+lumbarp --SS
+heat2 ---S
+heatf --PS
+radiohdd SSS-
+radionav --OS
+sirius PSSS
+sp6 SSS-
+sp9 ---S
+bt PSSS
+bsm ---P
+rcp ---P
+parksense ---P
+alarm --SS
++Blacktop Package|-SO-|shiftlea stwlea roofdel:2 blackint fog:2 headbezel scuff grillegloss w17dark
++Driver Convenience Group|--OS|conrear visorlit acauto homelink stwheat shades heatf heat2:3 lambient lswivel ldoorstor bt:3
++Mobility Prep Group|O-OO|del2 loadlevel
++Safety Sphere Group|---O|parksense bsm rcp
++Single-DVD Entertainment Group|OOOO|dvd1 inv115 wheadph hdmi sirius:0,2 radiohdd:0,2
++Trailer Tow Group|OOOO|wiring hitch loadlevel:3
++Uconnect Hands-Free Group|OSSS|shiftlea mirdim stwaudio bt sirius stwlea
+! The Town & Country was no longer offered, so this year covers the Grand Caravan only. | Town & Country nie było już w ofercie, dlatego ten rocznik obejmuje tylko Grand Caravana.
+@D2018|SE,SE Plus,SXT,GT
+* e36 abs cruise hdcool fueleco tipstart hbody glass drl headquad mats keyless tilttel winall headrest camera airfront aircurt airside airknee latch esc tpms sway
+blockheat OOOO
+remstart -SSS
+loadlevel ---P
+suspPerf ---S
+suspTour SSS-
+beltblack SS-S
+beltbright --S-
+doorman SS--
+doorpow --SS
+fog -SSS
+grillebb S-S-
+grillebody ---S
+grillegloss -SP-
+headauto -SSS
+headbezel -SPS
+liftgate --SS
+mirblack S---
+mirbody -SSS
+rackblack OOPO
+rackbright --S-
+inflator SSS-
+spare OOOO
+w17cov S---
+w17alu --S-
+w17dark -SPS
+acauto --PS
+ac3 SSS-
+ldoorstor --PS
+lambient --PS
+lswivel --PS
+conrear --PS
+mirdim PSSS
+visorlit --PS
+inv115 PPPS
+shades --XS
+shiftlea PSSS
+stwheat --PS
+stwlea PSSS
+stwaudio PSSS
+floorcon -S--
+consuper --SS
+evic ---S
+homelink --PS
+cloth SS--
+leathersuede --S-
+leatherperf ---S
+bench2 SS--
+stowngo OOSS
+drv8 -OSS
+pass8 ---S
+lumbarp -PSS
+heatf --PS
+radiohdd SSS-
+radionav -OOS
+sirius PSSS
+sp6 SSS-
+sp9 ---S
+bt PSSS
+bsm ---P
+rcp ---P
+parksense ---P
+alarm -SSS
++Blacktop Package|-SO-|shiftlea stwlea roofdel:2 blackint fog:2 headbezel scuff grillegloss w17dark
++Driver Convenience Group|--OS|conrear visorlit acauto homelink stwheat shades heatf lambient lswivel ldoorstor bt:3
++Safety Sphere Group|---O|parksense bsm rcp
++Single-DVD Entertainment Group|OOOO|dvd1 inv115 wheadph hdmi sirius:0,2
++Trailer Tow Group|---O|wiring hitch loadlevel
++Uconnect Hands-Free Group|OSSS|shiftlea mirdim stwaudio bt sirius stwlea
+! The Town & Country was no longer offered, so this year covers the Grand Caravan only. Sunshades are for the 2nd row only. | Town & Country nie było już w ofercie, dlatego ten rocznik obejmuje tylko Grand Caravana. Rolety są tylko w 2. rzędzie.
+@D2019|SE,SE Plus,SXT
+* e36 abs cruise hdcool fueleco tipstart suspTour glass drl headquad inflator ac3 mats mirdim keyless tilttel winall headrest radiohdd sp6 camera airfront aircurt airside airknee latch esc tpms sway
+blockheat OOO
+remstart -SS
+beltblack SSP
+beltbright --S
+hblack S--
+hbody -SS
+doorman SS-
+doorpow --S
+fog -SS
+grillebb S-S
+grillegloss -SP
+headauto -SS
+headbezel -SP
+liftgate --S
+mirblack S--
+mirbody -SS
+rackblack OOO
+rackbright --S
+w17cov S--
+w17alu --S
+w17dark -SP
+acauto --P
+ldoorstor --P
+lambient --P
+lswivel --P
+visorlit --P
+inv115 PPP
+shades --X
+shiftlea PSS
+stwheat --P
+stwlea -SS
+stwaudio PSS
+floorcon -S-
+consuper --S
+homelink --P
+cloth SS-
+leathersuede --S
+bench2 SS-
+stowngo OOS
+drv8 -OS
+lumbarp -PS
+heatf --P
+radionav -OO
+sirius PSS
+bt PSS
+alarm -SS
++Blacktop Package|-SO|blackint headbezel grillegloss scuff w17dark beltblack stwlea:2 shiftlea:2 fog:2 roofdel:2
++Driver Convenience Group|--O|acauto stwheat heatf conrear visorlit shades lambient lswivel ldoorstor homelink
++Mopar Premium Addition Group|OOO|slush sills splash
++Single-DVD Entertainment Group|OOO|dvd1 inv115 wheadph hdmi sirius
++Uconnect Hands-Free Group|OSS|shiftlea:1,2 stwaudio bt sirius stwlea:1,2
+! The Town & Country was no longer offered, so this year covers the Grand Caravan only. Sunshades are for the 2nd row only. | Town & Country nie było już w ofercie, dlatego ten rocznik obejmuje tylko Grand Caravana. Rolety są tylko w 2. rzędzie.

@@ -1,0 +1,40 @@
+Ambient Light Group|Oświetlenie nastrojowe
+Anniversary Edition|Edycja rocznicowa
+Blacktop Package|Czarny pakiet stylistyczny
+Climate Group|Klimatyzacja
+Crew Value Package|Pakiet bez dopłaty dla wersji Crew
+Driver Convenience Group|Komfort kierowcy
+Dual-DVD/Blu-ray Entertainment Group|Rozrywka: dwa ekrany i Blu-ray
+Entertainment Group #1|Rozrywka, wariant 1
+Entertainment Group #2|Rozrywka, wariant 2
+Entertainment Group #3|Rozrywka, wariant 3
+Entertainment Group #4|Rozrywka, wariant 4
+Entertainment Group #5|Rozrywka, wariant 5
+Exterior Appearance Group|Akcesoria zewnętrzne Mopar
+Family Value Group|Pakiet rodzinny
+Flexible Seating Group|Obrotowe fotele i stolik
+Heated Seat Group|Podgrzewane fotele
+Leather Interior Group|Skórzane wnętrze
+Luxury Group|Pakiet luksusowy
+Mobility Prep Group|Przygotowanie pod przewóz osób na wózkach
+Mopar Premium Addition Group|Akcesoria Mopar Premium
+Mopar Running Boards|Stopnie boczne Mopar
+Passenger Convenience Group|Komfort pasażerów
+Popular Equipment Group|Najczęściej wybierane wyposażenie
+Power and Remote Entry Group|Elektryka drzwi, szyb i fotela
+Power Convenience Group|Elektryczne drzwi i klapa
+Power Window Group|Elektryczne szyby
+Premium Group|Pakiet Premium
+Premium Interior Group I|Wnętrze Premium I
+Premium Interior Group II|Wnętrze Premium II
+SE Plus Group|Rozszerzenie wersji SE
+Safety Group|Bezpieczeństwo
+Safety Sphere Group|Asystenci bezpieczeństwa
+SafetyTec Package|Asystenci bezpieczeństwa
+Security Group|Alarm i zabezpieczenia
+Single-DVD Entertainment Group|Rozrywka: jeden ekran
+Sound Group|Nagłośnienie
+Special Appearance Group|Pakiet stylistyczny
+Trailer Tow Group|Przygotowanie do holowania
+Trailer Tow Prep Group|Przygotowanie do holowania
+Uconnect Hands-Free Group|Zestaw głośnomówiący Uconnect

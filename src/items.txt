@@ -1,0 +1,18 @@
+# elementy pakietów, które nie są osobnym wierszem tabeli
+wheadph|Wireless headphones and remote|Słuchawki bezprzewodowe i pilot
+hdmi|HDMI and/or USB charging ports|Gniazda HDMI i/lub USB do ładowania
+ipod|iPod interface|Złącze iPod
+doorcourt|Door courtesy lamps|Oświetlenie progów w drzwiach
+table|Removable, stowable 2nd-row table|Wyjmowany, chowany stolik w 2. rzędzie
+runbrd|Molded running boards|Stopnie boczne
+slush|All-weather slush mats|Dywaniki całoroczne
+mopmats|Mopar premium floor mats|Dywaniki Mopar Premium
+sills|Door sill guards|Nakładki progowe
+splash|Splash guards|Chlapacze
+wiring|Trailer tow wiring harness|Wiązka elektryczna haka
+hitch|Class II hitch receiver|Hak holowniczy klasy II
+blackint|All-black interior accents|Czarne wykończenie wnętrza
+scuff|Rear fascia scuff pad|Nakładka ochronna na tylny zderzak
+roofdel|Roof rack deleted|Bez relingów dachowych
+del2|2nd-row seats deleted (for wheelchair conversion)|Bez foteli w 2. rzędzie (pod zabudowę dla wózka)
+anniv|Anniversary radio splash screen|Rocznicowy ekran powitalny radia

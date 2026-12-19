@@ -1,0 +1,146 @@
+# kategoria: #id|EN|PL ; cecha: id|EN|PL
+#engine|Engine and transmission|Silnik i skrzynia biegów
+e33|3.3L V6 Flex Fuel, 175 hp, 4-speed automatic|3.3 V6 Flex Fuel, 175 hp (177 KM), automat 4-biegowy
+e38|3.8L V6, 197 hp, 6-speed automatic|3.8 V6, 197 hp (200 KM), automat 6-biegowy
+e40|4.0L V6, 251 hp, 6-speed automatic|4.0 V6, 251 hp (254 KM), automat 6-biegowy
+e36|3.6L Pentastar V6 Flex Fuel, 283 hp, 6-speed automatic|3.6 Pentastar V6 Flex Fuel, 283 hp (287 KM), automat 6-biegowy
+#mech|Chassis and mechanical|Podwozie i mechanika
+abs|4-wheel antilock disc brakes (ABS)|Hamulce tarczowe na 4 koła z ABS
+cruise|Cruise control|Tempomat
+suspTour|Touring-tuned suspension|Zawieszenie o charakterystyce turystycznej (Touring)
+suspPerf|Performance-tuned suspension|Zawieszenie o charakterystyce sportowej (Performance)
+loadlevel|Load-leveling, height-control rear suspension|Samopoziomujące tylne zawieszenie
+hdcool|Heavy-duty engine cooling|Wzmocnione chłodzenie silnika
+fueleco|Fuel economizer mode|Tryb oszczędzania paliwa (Fuel Economizer)
+tipstart|Tip Start|Rozruch jednym ruchem kluczyka (Tip Start)
+blockheat|Engine block heater|Grzałka bloku silnika
+remstart|Remote start|Zdalne uruchamianie silnika
+#ext|Exterior|Nadwozie
+doorman|Manual sliding doors|Drzwi przesuwne otwierane ręcznie
+doorpow|Power sliding doors, both sides|Elektryczne drzwi przesuwne po obu stronach
+liftgate|Power liftgate|Elektryczna klapa bagażnika
+sunroof|Power sunroof|Elektryczny szyberdach
+rackblack|Roof rack, black rails|Relingi dachowe czarne
+rackbright|Roof rack, bright rails|Relingi dachowe chromowane
+fog|Fog lamps|Światła przeciwmgielne
+headquad|Quad halogen headlamps|Reflektory halogenowe poczwórne
+headhid|HID (xenon) headlamps|Reflektory ksenonowe (HID)
+headauto|Automatic headlamps|Automatyczne włączanie świateł
+headbeam|Automatic high beams (SmartBeam)|Automatyczne światła drogowe (SmartBeam)
+headbezel|Black headlamp bezels|Czarne wnętrze reflektorów
+drl|Daytime running lamps|Światła do jazdy dziennej
+grillebright|Bright grille|Grill chromowany
+grillebb|Black grille with bright trim|Grill czarny z chromowaną ramką
+grillebody|Body-color grille|Grill w kolorze nadwozia
+grillegloss|Gloss Black grille|Grill w czarnym połysku
+grillebc|Black Chrome grille|Grill w czarnym chromie
+mirman|Mirrors: black, manual|Lusterka czarne, regulowane ręcznie
+mirblack|Mirrors: black, power, heated|Lusterka czarne, elektryczne, podgrzewane
+mirbody|Mirrors: body-color, power, heated|Lusterka w kolorze nadwozia, elektryczne, podgrzewane
+mirchrome|Mirrors: chrome, heated, with turn signals and auto-dimming driver side|Lusterka chromowane, podgrzewane, z kierunkowskazami i samościemniającym lusterkiem kierowcy
+mirfold|Power-folding mirrors|Lusterka składane elektrycznie
+mirmem|Mirror position memory|Pamięć ustawienia lusterek
+hblack|Door handles: black|Klamki czarne
+hbody|Door handles: body-color|Klamki w kolorze nadwozia
+hbright|Door handles: bright|Klamki chromowane
+moldblack|Bodyside molding: black|Listwy boczne czarne
+moldbody|Bodyside molding: body-color|Listwy boczne w kolorze nadwozia
+moldbright|Bodyside molding: bright|Listwy boczne chromowane
+beltblack|Window trim molding: black|Listwy okienne czarne
+beltbright|Window trim molding: bright|Listwy okienne chromowane
+glasstint|Tinted glass|Szyby lekko barwione
+glass|Deep-tint sunscreen glass|Szyby przyciemniane
+winfront1|Power front windows only|Elektryczne szyby tylko z przodu
+winall|Power front, 2nd-row and rear vent windows|Elektryczne szyby z przodu, w 2. rzędzie i uchylne z tyłu
+wiprain|Rain-sensing wipers|Wycieraczki z czujnikiem deszczu
+w16cov|16" steel wheels with covers|Felgi stalowe 16" z kołpakami
+w16alu|16" aluminum wheels|Felgi aluminiowe 16"
+w17cov|17" steel wheels with covers|Felgi stalowe 17" z kołpakami
+w17alu|17" aluminum wheels, silver|Felgi aluminiowe 17" srebrne
+w17pol|17" polished aluminum wheels|Felgi aluminiowe 17" polerowane
+w17dark|17" aluminum wheels, dark finish (Satin Carbon, Hyper Black or Gloss Black pockets)|Felgi aluminiowe 17" ciemne (Satin Carbon, Hyper Black lub Gloss Black)
+w17chrome|17" chrome-clad or PVD aluminum wheels|Felgi aluminiowe 17" chromowane lub PVD
+inflator|Tire inflator kit|Zestaw naprawczy do opon
+spare|Compact spare tire|Dojazdowe koło zapasowe
+#int|Interior and comfort|Wnętrze i komfort
+ac1|Air conditioning, front, manual|Klimatyzacja manualna z przodu
+ac2|Air conditioning, dual-zone manual|Klimatyzacja manualna 2-strefowa
+ac3|Air conditioning, 3-zone manual|Klimatyzacja manualna 3-strefowa
+acauto|3-zone automatic climate control|Klimatyzacja automatyczna 3-strefowa
+tilt|Tilt steering column|Kierownica regulowana w pionie
+tilttel|Tilt/telescoping steering column|Kierownica regulowana w dwóch płaszczyznach
+stwlea|Leather-wrapped steering wheel|Kierownica obszyta skórą
+stwwood|Wood and leather steering wheel|Kierownica ze skóry i drewna
+stwheat|Heated steering wheel|Podgrzewana kierownica
+stwaudio|Audio controls on steering wheel|Sterowanie radiem z kierownicy
+shiftlea|Leather-wrapped shift knob|Gałka zmiany biegów obszyta skórą
+pedals|Power-adjustable pedals|Elektrycznie regulowane pedały
+trip|Trip computer|Komputer pokładowy
+evic|Electronic Vehicle Information Center (EVIC)|Rozbudowany komputer pokładowy (EVIC)
+floorcon|Basic floor console with cup holders|Prosta konsola podłogowa z uchwytami na kubki
+conprem|Premium sliding, removable floor console|Przesuwna, wyjmowana konsola Premium
+consuper|Super Console (fixed center console)|Super Console (stała konsola środkowa)
+conrear|Rear overhead console|Tylna konsola podsufitowa
+lambient|Overhead ambient lighting|Nastrojowe oświetlenie podsufitki
+lswivel|Swiveling rear reading lamps|Obrotowe lampki do czytania z tyłu
+ldoorstor|Illuminated front-door storage|Podświetlane schowki w przednich drzwiach
+lflash|Removable rechargeable flashlight|Wyjmowana latarka z ładowaniem
+visorlit|Illuminated vanity mirrors|Podświetlane lusterka w osłonach przeciwsłonecznych
+mirdim|Auto-dimming rearview mirror|Samościemniające lusterko wsteczne
+homelink|Universal garage door opener (HomeLink)|Pilot do bramy wbudowany w auto (HomeLink)
+inv115|115V power outlet|Gniazdo 115 V
+shades|Rear window sunshades|Rolety przeciwsłoneczne z tyłu
+mats|Floor mats|Dywaniki
+#seat|Seats|Fotele
+cloth|Cloth upholstery|Tapicerka materiałowa
+leatherette|Leatherette with suede inserts|Skóra ekologiczna z wstawkami z zamszu
+leather|Leather-trimmed seats|Tapicerka skórzana
+leatherperf|Perforated leather-trimmed seats|Tapicerka z perforowanej skóry
+leathersuede|Leather with suede inserts or accents|Skóra z wstawkami lub akcentami z zamszu
+drv8|8-way power driver's seat|Fotel kierowcy regulowany elektrycznie (8 kierunków)
+pass8|8-way power front passenger seat|Fotel pasażera regulowany elektrycznie (8 kierunków)
+lumbar|Driver's lumbar support, manual|Ręczna regulacja podparcia lędźwi kierowcy
+lumbarp|Driver's lumbar support, power|Elektryczna regulacja podparcia lędźwi kierowcy
+memory|Driver's seat memory|Pamięć ustawień fotela kierowcy
+heatf|Heated front seats|Podgrzewane fotele przednie
+heat2|Heated 2nd-row seats|Podgrzewane fotele w 2. rzędzie
+bench2|2nd-row removable bench|Wyjmowana kanapa w 2. rzędzie
+benchchild|2nd-row bench with 2 integrated child seats|Kanapa w 2. rzędzie z 2 wbudowanymi fotelikami
+stowngo|Stow 'n Go seats (2nd row folds into the floor)|Fotele Stow 'n Go (2. rząd chowany w podłodze)
+swivel|Swivel 'n Go (2nd-row swiveling seats)|Swivel 'n Go (obrotowe fotele w 2. rzędzie)
+booster|2nd-row swiveling seats with child boosters|Obrotowe fotele w 2. rzędzie z podwyższeniem dla dzieci
+fixedbuck|Larger 2nd-row bucket seats, not Stow 'n Go|Większe fotele w 2. rzędzie, bez chowania w podłodze
+pow3|Power-folding 3rd row|Elektrycznie składany 3. rząd
+headrest|Active front head restraints|Aktywne zagłówki z przodu
+#media|Audio and multimedia|Audio i multimedia
+radiocd|AM/FM/CD/MP3 radio|Radio AM/FM/CD/MP3
+radiohdd|Touchscreen radio with DVD and hard drive (MyGIG, 430)|Radio z ekranem dotykowym, DVD i dyskiem (MyGIG, 430)
+radionav|Touchscreen radio with navigation (MyGIG, 430N, 730N)|Radio z ekranem dotykowym i nawigacją (MyGIG, 430N, 730N)
+bt|Uconnect hands-free phone / voice command|Uconnect: zestaw głośnomówiący / sterowanie głosem
+sirius|SiriusXM satellite radio|Radio satelitarne Sirius/SiriusXM
+siriustv|SIRIUS Backseat TV|Telewizja SIRIUS Backseat TV
+dvd1|Rear video: one screen (2nd row)|Wideo z tyłu: jeden ekran (2. rząd)
+dvd2|Rear video: two screens (2nd and 3rd row)|Wideo z tyłu: dwa ekrany (2. i 3. rząd)
+bluray|Blu-ray player|Odtwarzacz Blu-ray
+sp4|4 speakers|4 głośniki
+sp6|6 speakers|6 głośników
+sp9|9 speakers, subwoofer, 506 W amplifier|9 głośników, subwoofer, wzmacniacz 506 W
+mopweb|Uconnect Web Wi-Fi (Mopar accessory)|Uconnect Web Wi-Fi (akcesorium Mopar)
+#safe|Safety and security|Bezpieczeństwo
+airfront|Front airbags|Przednie poduszki powietrzne
+aircurt|Side-curtain airbags, all 3 rows|Kurtyny powietrzne we wszystkich 3 rzędach
+airside|Front seat-mounted side airbags|Boczne poduszki w przednich fotelach
+airknee|Driver's knee airbag|Poduszka kolanowa kierowcy
+esc|Stability control (ESP/ESC) with traction control|Kontrola stabilności (ESP/ESC) i trakcji
+sway|Trailer sway control|Stabilizacja toru jazdy przyczepy
+latch|LATCH child-seat anchors|Mocowania fotelików LATCH
+camera|ParkView rear camera|Kamera cofania ParkView
+parksense|ParkSense rear parking sensors|Tylne czujniki parkowania ParkSense
+bsm|Blind Spot Monitoring|Monitorowanie martwego pola
+rcp|Rear Cross-Path Detection|Ostrzeganie o ruchu poprzecznym przy cofaniu
+keyless|Remote keyless entry, engine immobilizer|Centralny zamek z pilotem i immobilizer
+kng|Keyless Enter 'n Go|Dostęp i rozruch bezkluczykowy (Keyless Enter 'n Go)
+alarm|Security alarm|Alarm
+dooralert|Sliding door alert system|Sygnalizacja otwarcia drzwi przesuwnych
+tpms|Tire pressure warning lamp|Kontrolka ciśnienia w oponach
+tpmsdisp|Tire pressure display for each tire|Wyświetlanie ciśnienia w każdej oponie
