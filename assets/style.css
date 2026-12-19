@@ -30,11 +30,11 @@ h1 { margin: 0; font: 500 1.125rem/1.25 var(--cond); letter-spacing: .02em; }
 .cover p { text-wrap: balance; }
 .lineup { font-size: 1.125rem; line-height: 1.35; }
 .dodge { background: #0c0c0c; color: #fff; font-family: var(--cond); }
-.dodge::before, .dodge::after { content: ""; position: absolute; z-index: -1; inset: 0; }
+.dodge::before, .dodge::after { content: ""; position: absolute; z-index: -1; inset: 0 0 0 auto; width: min(100%, 48rem); }
 .dodge::before { background: var(--red); clip-path: polygon(56% 0, 78% 0, 44% 100%, 22% 100%); }
 .dodge::after { background: #8e0f15; clip-path: polygon(84% 0, 106% 0, 72% 100%, 50% 100%); }
-.dodge .lockup { order: 2; align-self: flex-end; background: #0c0c0c; padding: .7rem 1.1rem .8rem; }
-.dodge .lineup { align-self: flex-start; background: #0c0c0c; padding: .35rem .7rem; letter-spacing: .04em; }
+.dodge .lockup { align-self: flex-end; background: #0c0c0c; padding: .7rem 1.1rem .8rem; }
+.dodge .lineup { align-self: flex-end; text-align: right; background: #0c0c0c; padding: .35rem .7rem; margin-bottom: -.35rem; letter-spacing: .04em; }
 .dodge .cy { font-size: 1.35rem; line-height: 1.1; letter-spacing: .14em; }
 .dodge .cn { font-size: clamp(1.5rem, 3.1vw, 2.75rem); line-height: 1.1; letter-spacing: .08em; text-transform: uppercase; font-weight: 500; }
 .dodge .cn i { color: #f0363d; letter-spacing: -.02em; }
@@ -46,7 +46,7 @@ h1 { margin: 0; font: 500 1.125rem/1.25 var(--cond); letter-spacing: .02em; }
 .covers:is([data-y="2008"],[data-y="2009"],[data-y="2010"],[data-y="2011"],[data-y="2012"],[data-y="2013"],[data-y="2014"],[data-y="2015"]) .dodge .cn i { color: #fff; }
 
 .chrysler { --c1: #93a189; --c2: #151a13; background: var(--c1); color: var(--c2); font-family: var(--geo); transition: background .25s; }
-.chrysler::before { content: "T&C"; position: absolute; z-index: -1; right: -.04em; bottom: -.3em; font: 300 clamp(13rem, 27vw, 25rem)/1 var(--geo); letter-spacing: -.07em; opacity: .1; white-space: nowrap; }
+.chrysler::before { content: "T&C"; position: absolute; z-index: -1; left: min(22rem, 45%); bottom: -.3em; font: 300 clamp(13rem, 27vw, 25rem)/1 var(--geo); letter-spacing: -.07em; opacity: .1; white-space: nowrap; }
 .chrysler .lockup { align-self: flex-start; border: 1.5px solid; padding: .7rem 1.1rem .75rem; text-transform: uppercase; }
 .chrysler .cy, .chrysler .cb { font-size: 1.2rem; line-height: 1.2; letter-spacing: .24em; }
 .chrysler .tc { font-size: clamp(3rem, 5.6vw, 4.75rem); line-height: 1; letter-spacing: -.04em; }
@@ -171,6 +171,7 @@ footer { background: #0c0c0c; color: #d9d9d7; padding: 1rem 0; }
   .chrysler .lockup { padding: .5rem .65rem; }
   .chrysler .cy, .chrysler .cb { font-size: 1.0625rem; letter-spacing: .16em; } .chrysler .cn { font-size: 1rem; letter-spacing: .03em; }
   .lineup { font-size: 1.0625rem; }
+  .dodge .lineup { align-self: stretch; text-align: left; }
   #years { grid-template-columns: repeat(6, 1fr); padding: 0; } #years span { min-height: 48px; }
   .sum, .pkgs { grid-template-columns: 1fr; gap: 2rem; }
   .sum > *, .pkgs > *, .sum > .C, .pkgs > .C { padding: 0; border: 0; }
