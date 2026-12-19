@@ -2,7 +2,7 @@
 
 Strona pokazuje wersje wyposażenia i pakiety obu modeli rok po roku (2008–2019, Town & Country do 2016). Polska wersja jest w `index.html`, angielska w `en/index.html`.
 
-Dane pochodzą z amerykańskich broszur producenta. Broszur i zdjęć w repozytorium nie ma.
+Dane pochodzą z amerykańskich broszur producenta, a Lancia Voyager 2012 z polskiego cennika. Broszur i zdjęć w repozytorium nie ma.
 
 ## Jak poprawić dane
 
