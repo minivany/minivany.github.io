@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dodge Grand Caravan i Chrysler Town &amp; Country: porównywarka wyposażenia 2008–2019</title>
+<meta name="description" content="Wersje wyposażenia i pakiety Dodge Grand Caravana oraz Chryslera Town &amp; Country rok po roku, na podstawie amerykańskich broszur.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="pl" href="./">
+<link rel="alternate" hreflang="en" href="en/">
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link rel="stylesheet" href="https://fonts.bunny.net/css?family=barlow-condensed:400,500,600|barlow-semi-condensed:400,600|jost:300,400,500&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+  <div class="top"><h1>Porównywarka wyposażenia: Dodge Grand Caravan i Chrysler Town &amp; Country</h1>
+  <nav class="lang" aria-label="Język"><a id="lpl" href="./" hreflang="pl" lang="pl" aria-current="page">Polski</a><a id="len" href="en/" hreflang="en" lang="en">English</a></nav></div>
+  <div class="covers" id="covers">
+    <div class="cover dodge"><div class="lockup"><p class="cy yy"></p><p class="cn">Dodge <i aria-hidden="true">///</i> Grand Caravan</p></div><p class="lineup" id="lineD"></p></div>
+    <div class="cover chrysler" id="sideC"><div class="lockup"><p class="cy yy"></p><p class="cb">Chrysler</p><p class="tc" aria-hidden="true">T&amp;C</p><p class="cn">Town &amp; Country</p></div><p class="lineup" id="lineC"></p></div>
+  </div>
+  <fieldset class="years"><legend>Wybierz rocznik</legend><div id="years"></div></fieldset>
+</header>
+
+<main>
+  <noscript><p class="note">Ta strona wymaga włączonej obsługi JavaScript.</p></noscript>
+
+  <section aria-labelledby="sumh">
+    <h2 id="sumh">Najważniejsze różnice <span class="yr"></span></h2>
+    <p class="lead" id="sump">Zestawienie obejmuje wszystkie wersje z danego rocznika i tylko ważniejsze elementy wyposażenia. Pełna lista jest w tabeli poniżej.</p>
+    <div id="summary"></div>
+    <div id="note"></div>
+  </section>
+
+  <section aria-labelledby="tabh">
+    <h2 id="tabh">Wyposażenie wersji <span class="yr"></span></h2>
+    <div class="trims" id="trims" role="group" aria-label="Pokaż wersje"></div>
+    <div class="tools">
+      <label class="search"><span>Szukaj w wyposażeniu</span><input type="search" id="q" placeholder="np. kamera, fotele, 115 V" autocomplete="off"></label>
+      <label class="jump"><span>Przejdź do działu</span><select id="jump"></select></label>
+      <label class="switch"><input type="checkbox" id="diff"><i aria-hidden="true"></i><span>Tylko różnice</span></label>
+    </div>
+    <ul class="legend" id="legend"></ul>
+    <p class="count" id="count" role="status"></p>
+    <div class="thead" id="thead" aria-hidden="true"><div id="theadin"></div></div>
+    <div class="scroll" id="scroll" tabindex="0" role="region" aria-labelledby="tabh"><div id="table"></div></div>
+  </section>
+
+  <section aria-labelledby="pkgh">
+    <h2 id="pkgh">Pakiety i opcje grupowe <span class="yr"></span></h2>
+    <p class="lead">Pakiety dostępne dla zaznaczonych wersji, wraz z zawartością.</p>
+    <div id="pkgs" class="pkgs"></div>
+  </section>
+
+  <section class="src" aria-labelledby="srch">
+    <h2 id="srch">Skąd są te dane</h2>
+    <p>Dane pochodzą z broszur producenta na rynek amerykański. Samochody z Kanady, Meksyku i Europy mogły mieć inne wersje i pakiety. Konkretny egzemplarz najlepiej sprawdzić po numerze VIN.</p>
+    <p>Broszury czasem się mylą, a część informacji w nich po prostu pominięto. Kreska w tabeli oznacza, że broszura nie wymienia danego elementu dla tej wersji. Nie zawsze znaczy to, że nie dało się go zamówić.</p>
+    <p>Moc podana przez producenta w hp została przeliczona na KM. Broszury można znaleźć w archiwum <a href="https://www.auto-brochures.com/">auto-brochures.com</a>.</p>
+  </section>
+</main>
+<footer><p>Strona hobbystyczna, niezwiązana z producentem. Nazwy Dodge, Chrysler, Mopar i Uconnect są znakami towarowymi ich właścicieli.</p></footer>
+<div id="pop" role="dialog" hidden></div>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
