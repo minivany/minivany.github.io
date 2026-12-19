@@ -11,13 +11,14 @@ for(const l of lines('packages.txt')){const[n,pl]=l.split('|');pkgs[n]=pl}
 let c;
 for(const l of lines('data.txt')){
   if(l[0]=='@'){const[k,t]=l.slice(1).split('|');c=cars[k]={trims:t.split(','),f:{},p:[]};continue}
+  if(l[0]=='$'||l[0]=='%'){const[en,pl,v]=l.slice(1).split('|'),a=v.split(',');if(a.length!=c.trims.length)err.push('ceny '+l);(c[l[0]=='$'?'price':'opts']??=[]).push({en,pl,v:a.map(x=>/^\d+$/.test(x)?+x:x)});continue}
   const n=c.trims.length,K=Object.keys(cars).at(-1);
   const set=(id,code)=>{if(!feats[id])err.push(`${K} nieznane ${id}`);if(c.f[id])err.push(`${K} powtórzone ${id}`);
     if(code.length!=n||/[^SOPX.\-]/.test(code))err.push(`${K} ${id} zły kod ${code}`);c.f[id]=code};
   if(l[0]=='*')l.slice(1).trim().split(/\s+/).forEach(i=>set(i,'S'.repeat(n)));
   else if(l[0]=='!'){const[en,pl]=l.slice(1).split('|').map(s=>s.trim());c.note={en,pl}}
-  else if(l[0]=='+'){const[name,code,it]=l.slice(1).split('|');if(!(name in pkgs))err.push(K+' pakiet? '+name);if(code.length!=n)err.push(K+name+code);
-    c.p.push({n:name,c:code,i:it.trim()?it.trim().split(/\s+/).map(x=>{const[id,o]=x.split(':');if(!feats[id]&&!items[id])err.push(K+' element? '+id);return o?[id,o.split(',').map(Number)]:[id]}):[]})}
+  else if(l[0]=='+'){const[name,code,it,zl]=l.slice(1).split('|');if(!(name in pkgs))err.push(K+' pakiet? '+name);if(code.length!=n)err.push(K+name+code);
+    c.p.push({n:name,c:code,i:it.trim()?it.trim().split(/\s+/).map(x=>{const[id,o]=x.split(':');if(!feats[id]&&!items[id])err.push(K+' element? '+id);return o?[id,o.split(',').map(Number)]:[id]}):[],...(zl&&{zl:+zl})})}
   else{const[id,code]=l.split(/\s+/);set(id,code)}
 }
 for(const[k,c]of Object.entries(cars)){

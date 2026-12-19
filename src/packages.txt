@@ -38,3 +38,7 @@ Special Appearance Group|Pakiet stylistyczny
 Trailer Tow Group|Przygotowanie do holowania
 Trailer Tow Prep Group|Przygotowanie do holowania
 Uconnect Hands-Free Group|Zestaw głośnomówiący Uconnect
+Connectivity|Łączność i skórzana kierownica
+Dolce Vita|Rozrywka, wariant 2, razem z Premium Convenience Group
+Premium Convenience Group|Dostęp bezkluczykowy i czujnik deszczu
+Travel Convenience Group|Wyposażenie na podróż

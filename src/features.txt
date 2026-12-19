@@ -4,6 +4,10 @@ e33|3.3L V6 Flex Fuel, 175 hp, 4-speed automatic|3.3 V6 Flex Fuel, 175 hp (177 K
 e38|3.8L V6, 197 hp, 6-speed automatic|3.8 V6, 197 hp (200 KM), automat 6-biegowy
 e40|4.0L V6, 251 hp, 6-speed automatic|4.0 V6, 251 hp (254 KM), automat 6-biegowy
 e36|3.6L Pentastar V6 Flex Fuel, 283 hp, 6-speed automatic|3.6 Pentastar V6 Flex Fuel, 283 hp (287 KM), automat 6-biegowy
+e36eu|3.6L V6 petrol, 283 PS, 6-speed automatic (European)|3.6 V6 benzyna, 283 KM, automat 6-biegowy (Europa)
+e28|2.8L diesel, 163 PS, 6-speed automatic|2.8 diesel, 163 KM, automat 6-biegowy
+dpf|Diesel particulate filter (diesel only)|Filtr cząstek stałych DPF (tylko diesel)
+autostick|AutoStick manual gear selection|Ręczna zmiana biegów AutoStick
 #mech|Chassis and mechanical|Podwozie i mechanika
 abs|4-wheel antilock disc brakes (ABS)|Hamulce tarczowe na 4 koła z ABS
 cruise|Cruise control|Tempomat
@@ -25,6 +29,7 @@ rackbright|Roof rack, bright rails|Relingi dachowe chromowane
 fog|Fog lamps|Światła przeciwmgielne
 headquad|Quad halogen headlamps|Reflektory halogenowe poczwórne
 headhid|HID (xenon) headlamps|Reflektory ksenonowe (HID)
+headwash|Headlamp washers and self-leveling|Spryskiwacze i samopoziomowanie reflektorów
 headauto|Automatic headlamps|Automatyczne włączanie świateł
 headbeam|Automatic high beams (SmartBeam)|Automatyczne światła drogowe (SmartBeam)
 headbezel|Black headlamp bezels|Czarne wnętrze reflektorów
@@ -38,6 +43,7 @@ mirman|Mirrors: black, manual|Lusterka czarne, regulowane ręcznie
 mirblack|Mirrors: black, power, heated|Lusterka czarne, elektryczne, podgrzewane
 mirbody|Mirrors: body-color, power, heated|Lusterka w kolorze nadwozia, elektryczne, podgrzewane
 mirchrome|Mirrors: chrome, heated, with turn signals and auto-dimming driver side|Lusterka chromowane, podgrzewane, z kierunkowskazami i samościemniającym lusterkiem kierowcy
+mirchromeh|Mirrors: chrome, heated|Lusterka chromowane, podgrzewane
 mirfold|Power-folding mirrors|Lusterka składane elektrycznie
 mirmem|Mirror position memory|Pamięć ustawienia lusterek
 hblack|Door handles: black|Klamki czarne
@@ -62,6 +68,8 @@ w17dark|17" aluminum wheels, dark finish (Satin Carbon, Hyper Black or Gloss Bla
 w17chrome|17" chrome-clad or PVD aluminum wheels|Felgi aluminiowe 17" chromowane lub PVD
 inflator|Tire inflator kit|Zestaw naprawczy do opon
 spare|Compact spare tire|Dojazdowe koło zapasowe
+winch|Spare wheel winch|Winda koła zapasowego
+fuelcap|Locking fuel cap|Zamykany korek wlewu paliwa
 #int|Interior and comfort|Wnętrze i komfort
 ac1|Air conditioning, front, manual|Klimatyzacja manualna z przodu
 ac2|Air conditioning, dual-zone manual|Klimatyzacja manualna 2-strefowa
@@ -81,9 +89,11 @@ floorcon|Basic floor console with cup holders|Prosta konsola podłogowa z uchwyt
 conprem|Premium sliding, removable floor console|Przesuwna, wyjmowana konsola Premium
 consuper|Super Console (fixed center console)|Super Console (stała konsola środkowa)
 conrear|Rear overhead console|Tylna konsola podsufitowa
+conover|Overhead console|Konsola podsufitowa
 lambient|Overhead ambient lighting|Nastrojowe oświetlenie podsufitki
 lswivel|Swiveling rear reading lamps|Obrotowe lampki do czytania z tyłu
 ldoorstor|Illuminated front-door storage|Podświetlane schowki w przednich drzwiach
+cuplit|Illuminated cup holders|Podświetlane uchwyty na napoje
 lflash|Removable rechargeable flashlight|Wyjmowana latarka z ładowaniem
 visorlit|Illuminated vanity mirrors|Podświetlane lusterka w osłonach przeciwsłonecznych
 mirdim|Auto-dimming rearview mirror|Samościemniające lusterko wsteczne
@@ -91,8 +101,15 @@ homelink|Universal garage door opener (HomeLink)|Pilot do bramy wbudowany w auto
 inv115|115V power outlet|Gniazdo 115 V
 shades|Rear window sunshades|Rolety przeciwsłoneczne z tyłu
 mats|Floor mats|Dywaniki
+clock|Analog clock|Zegarek analogowy
+trays|Fold-down tables on front seatbacks|Rozkładane stoliki w oparciach przednich foteli
+baghooks|Shopping bag hooks on front seatbacks|Wieszaki na zakupy na oparciach przednich foteli
+cargocover|Cargo area cover|Zasłona przestrzeni bagażowej
+intchrome|Chrome interior accents|Chromowane akcenty we wnętrzu
+ashtray|Ashtrays, front and rear|Popielniczki z przodu i z tyłu
 #seat|Seats|Fotele
 cloth|Cloth upholstery|Tapicerka materiałowa
+seatpow|Power front seats (number of directions not stated)|Elektrycznie sterowane fotele przednie (bez podanej liczby kierunków)
 leatherette|Leatherette with suede inserts|Skóra ekologiczna z wstawkami z zamszu
 leather|Leather-trimmed seats|Tapicerka skórzana
 leatherperf|Perforated leather-trimmed seats|Tapicerka z perforowanej skóry
@@ -117,6 +134,8 @@ radiocd|AM/FM/CD/MP3 radio|Radio AM/FM/CD/MP3
 radiohdd|Touchscreen radio with DVD and hard drive (MyGIG, 430)|Radio z ekranem dotykowym, DVD i dyskiem (MyGIG, 430)
 radionav|Touchscreen radio with navigation (MyGIG, 430N, 730N)|Radio z ekranem dotykowym i nawigacją (MyGIG, 430N, 730N)
 bt|Uconnect hands-free phone / voice command|Uconnect: zestaw głośnomówiący / sterowanie głosem
+usb|USB port|Port USB
+aux|Audio input jack for mobile devices|Wejście audio jack dla urządzeń mobilnych
 sirius|SiriusXM satellite radio|Radio satelitarne Sirius/SiriusXM
 siriustv|SIRIUS Backseat TV|Telewizja SIRIUS Backseat TV
 dvd1|Rear video: one screen (2nd row)|Wideo z tyłu: jeden ekran (2. rząd)
@@ -125,12 +144,15 @@ bluray|Blu-ray player|Odtwarzacz Blu-ray
 sp4|4 speakers|4 głośniki
 sp6|6 speakers|6 głośników
 sp9|9 speakers, subwoofer, 506 W amplifier|9 głośników, subwoofer, wzmacniacz 506 W
+antglass|Antenna integrated in rear window|Antena w tylnej szybie
 mopweb|Uconnect Web Wi-Fi (Mopar accessory)|Uconnect Web Wi-Fi (akcesorium Mopar)
 #safe|Safety and security|Bezpieczeństwo
 airfront|Front airbags|Przednie poduszki powietrzne
 aircurt|Side-curtain airbags, all 3 rows|Kurtyny powietrzne we wszystkich 3 rzędach
 airside|Front seat-mounted side airbags|Boczne poduszki w przednich fotelach
 airknee|Driver's knee airbag|Poduszka kolanowa kierowcy
+pedprot|Active pedestrian protection|System aktywnej ochrony pieszych
+beltwarn|Front seat belt reminder|Sygnalizacja niezapiętych pasów z przodu
 esc|Stability control (ESP/ESC) with traction control|Kontrola stabilności (ESP/ESC) i trakcji
 sway|Trailer sway control|Stabilizacja toru jazdy przyczepy
 latch|LATCH child-seat anchors|Mocowania fotelików LATCH

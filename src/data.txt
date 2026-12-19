@@ -1,6 +1,8 @@
 # S standard, O opcja, P w pakiecie, X opcja lub w pakiecie, - brak, . broszura nie podaje
 # "* a b c" = standard we wszystkich wersjach; "+Nazwa|kody|elementy" (element:0,2 = tylko te wersje)
 # "! EN | PL" = uwaga do rocznika
+# "$EN|PL|ceny" = cena wersji, "%EN|PL|ceny" = cena opcji (S standard, - niedostępne); czwarte pole "+" = cena pakietu
+# @D Dodge, @C Chrysler, @L Lancia
 @D2008|SE 24F,SE 24G,SE 24H,SXT 25K,SXT 25L,SXT 28M,SXT 28N
 * abs tipstart tilt airfront aircurt esc latch keyless dooralert tpms cloth
 e33 SSS----
@@ -1544,3 +1546,74 @@ alarm -SS
 +Single-DVD Entertainment Group|OOO|dvd1 inv115 wheadph hdmi sirius
 +Uconnect Hands-Free Group|OSS|shiftlea:1,2 stwaudio bt sirius stwlea:1,2
 ! The Town & Country was no longer offered, so this year covers the Grand Caravan only. Sunshades are for the 2nd row only. | Town & Country nie było już w ofercie, dlatego ten rocznik obejmuje tylko Grand Caravana. Rolety są tylko w 2. rzędzie.
+@L2012|Silver,Gold,Platinum
+* e36eu autostick abs cruise tipstart mirfold grillebright glass winall w17pol spare winch fuelcap acauto tilttel stwaudio conover mats clock trays baghooks cargocover intchrome ashtray stowngo headrest aux antglass airfront airside aircurt esc latch pedprot beltwarn keyless dooralert
+e28 OOO
+dpf SSS
+loadlevel OOS
+doorpow -SS
+liftgate -SS
+sunroof -O-
+rackblack PS-
+rackbright --S
+fog -SS
+headhid -OS
+headwash -OS
+mirblack S--
+mirbody -S-
+mirchromeh --S
+mirmem --S
+hbright -PS
+moldbright -SS
+wiprain -PS
+stwlea PSS
+stwheat .SS
+shiftlea PSS
+pedals -SS
+trip PSS
+consuper -SS
+ldoorstor -SS
+cuplit -SS
+lflash -SS
+visorlit -SS
+mirdim PSS
+shades -SS
+leather SS-
+leathersuede --S
+seatpow -S-
+drv8 --S
+pass8 --S
+lumbarp -SS
+memory --S
+heatf -SS
+heat2 -SS
+pow3 --S
+radiocd SS-
+radiohdd -O-
+radionav -OS
+bt PSS
+usb PSS
+sp6 PS-
+sp9 --S
+parksense PSS
+bsm -OO
+kng -PS
+alarm -SS
+tpms S--
+tpmsdisp -SS
++Connectivity|OSS|bt stwaudio mirdim stwlea shiftlea|1200
++Dolce Vita|-O-|dvd2 wheadph wiprain kng hbright|11200
++Entertainment Group #2|-OO|dvd2 wheadph|12000
++Premium Convenience Group|-OS|wiprain kng hbright|2000
++Travel Convenience Group|OSS|rackblack:0,1 mirdim sp6:0,1 trip stwlea parksense|3500
+$3.6 petrol, 283 PS|3.6 benzyna, 283 KM|153900,165900,183900
+$2.8 diesel, 163 PS|2.8 diesel, 163 KM|167900,179900,197900
+%Metallic or special metallic paint|Lakier metaliczny lub specjalny metaliczny|4000,4000,4000
+%Power sunroof|Elektryczny szyberdach|-,5000,-
+%Xenon headlamps|Reflektory ksenonowe|-,4000,S
+%Radio with DVD and hard drive|Radio z DVD i dyskiem|-,3500,-
+%Radio with navigation|Radio z nawigacją|-,6500,S
+%Load-leveling rear suspension|Samopoziomujące tylne zawieszenie|2600,2600,S
+%Blind Spot Monitoring|Monitorowanie martwego pola|-,3500,3500
+%Dark rear glass deleted|Usunięcie ciemnych szyb|0,0,0
+! This data comes from the Polish price list, not a US brochure. It lists the heated steering wheel as standard on the Silver 3.6 but not on the Silver 2.8, so the table shows a question mark. Where the list marks both a basic and a better variant as standard on Platinum (e.g. leather, roof rails, mirrors), the table shows the better one. | Dane pochodzą z polskiego cennika, a nie z amerykańskiej broszury. Według cennika podgrzewana kierownica jest standardem w wersji Silver 3.6, ale w Silver 2.8 jej nie ma, dlatego w tabeli stoi znak zapytania. Jeśli cennik podaje dla wersji Platinum jako standard i zwykły, i lepszy wariant (np. skóry, relingów, lusterek), tabela pokazuje ten lepszy.
