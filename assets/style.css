@@ -1,7 +1,7 @@
 /* Układ i typografia według broszur: Dodge (czerń, czerwone ukosy, wąskie wersaliki) i Chrysler (spokojne tło, logotyp w ramce). */
 :root {
   color-scheme: light;
-  --bg: #fff; --ink: #161616; --mute: #595959; --line: #c9c9c7; --soft: #f0f0ee; --red: #c8161d; --sage: #59664f;
+  --bg: #fff; --ink: #161616; --mute: #595959; --line: #c9c9c7; --soft: #f0f0ee; --red: #c8161d; --sage: #59664f; --navy: #12205c;
   --cond: "Barlow Condensed", "Arial Narrow", "Roboto Condensed", sans-serif;
   --text: "Barlow Semi Condensed", "Arial Narrow", Arial, sans-serif;
   --geo: "Jost", "Century Gothic", "Futura", sans-serif;
@@ -61,6 +61,13 @@ h1 { margin: 0; font: 500 1.125rem/1.25 var(--cond); letter-spacing: .02em; }
 .covers[data-y="2016"] .chrysler { --c1: #f1f1f0; --c2: #1f1f1f; }
 .covers .chrysler.ended { --c1: #e4e4e2; --c2: #595959; }
 
+/* Lancia Voyager: granat z polskiego cennika, tylko rocznik 2012 */
+.covers.three { grid-template-columns: 1.15fr 1fr 1fr; }
+.lancia { background: #12205c; color: #fff; font-family: var(--text); }
+.lancia .lockup { align-self: flex-start; border-top: 3px solid #fff; padding-top: .6rem; }
+.lancia .cy { font-size: 1.35rem; line-height: 1.2; letter-spacing: .1em; }
+.lancia .cn { font-size: clamp(1.5rem, 2.7vw, 2.4rem); line-height: 1.15; font-weight: 600; }
+
 /* czarna listwa ze stopki broszury jako wybór rocznika */
 .years { border: 0; margin: 0; min-width: 0; background: #0c0c0c; color: #fff; padding: 0; }
 .years legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
@@ -84,10 +91,13 @@ small { font-size: 1rem; color: var(--mute); }
 /* zestawienia jak strony wersji w broszurach */
 .sum, .pkgs { display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; }
 .sum > *, .pkgs > * { padding-right: clamp(1rem, 3vw, 2.5rem); min-width: 0; }
-.sum > .C, .pkgs > .C { border-left: 1px solid var(--line); padding: 0 0 0 clamp(1rem, 3vw, 2.5rem); }
+.sum.n3, .pkgs.n3 { grid-template-columns: repeat(3, 1fr); }
+.sum > .C, .pkgs > .C, .sum > .L, .pkgs > .L { border-left: 1px solid var(--line); padding: 0 0 0 clamp(1rem, 3vw, 2.5rem); }
 .pkgs > :only-child { grid-column: 1 / -1; padding-right: 0; }
 .D > h3 { font: 400 1.75rem/1.2 var(--cond); letter-spacing: .07em; text-transform: uppercase; color: var(--red); }
 .C > h3 { font: 400 1.5rem/1.4 var(--geo); letter-spacing: .05em; text-transform: uppercase; color: var(--sage); }
+.n3 > .C { padding-right: clamp(1rem, 3vw, 2.5rem); }
+.L > h3 { font: 600 1.5rem/1.4 var(--text); color: var(--navy); }
 .sum h4 { display: flex; align-items: center; gap: .75rem; margin: 1rem 0 .35rem; font: 600 1.125rem/1.3 var(--cond); letter-spacing: .02em; }
 .sum h4::after { content: ""; flex: 1; border-top: 1px solid var(--ink); min-width: 1rem; }
 .sum ul, .pi { list-style: none; margin: 0; padding: 0; }
@@ -99,10 +109,12 @@ small { font-size: 1rem; color: var(--mute); }
 .tr { display: flex; flex-wrap: wrap; gap: .35rem; align-items: center; }
 .bn { width: 5.5rem; font: 500 1.25rem/1 var(--cond); letter-spacing: .06em; text-transform: uppercase; color: var(--red); }
 .tr.C .bn { font: 400 1.1rem/1 var(--geo); color: var(--sage); letter-spacing: .03em; }
+.tr.L .bn { font: 600 1.15rem/1 var(--text); color: var(--navy); letter-spacing: 0; text-transform: none; }
 .tr button { min-height: 44px; padding: 0 .85rem; font: 500 1.125rem/1 var(--cond); letter-spacing: .03em; background: #fff; border: 1px solid #8a8a88; cursor: pointer; }
 .tr button:hover { border-color: var(--ink); background: var(--soft); }
 .tr button[data-b][aria-pressed=true] { background: #0c0c0c; border-color: #0c0c0c; color: #fff; }
 .tr.C button[data-b][aria-pressed=true] { background: var(--sage); border-color: var(--sage); }
+.tr.L button[data-b][aria-pressed=true] { background: var(--navy); border-color: var(--navy); }
 .tr button[data-all] { border-color: transparent; padding-inline: .4rem; text-decoration: underline; text-underline-offset: 4px; }
 .tools { display: flex; flex-wrap: wrap; gap: 1rem 1.25rem; align-items: end; }
 .tools label > span { display: block; font: 600 1.0625rem/1.3 var(--cond); margin-bottom: .25rem; }
@@ -126,14 +138,16 @@ table { --f: 24rem; border-collapse: separate; border-spacing: 0; table-layout: 
 col.f { width: var(--f); }
 .thead td, .thead th { padding: .4rem .25rem; font: 500 1.0625rem/1.15 var(--cond); letter-spacing: .03em; vertical-align: bottom; overflow-wrap: break-word; }
 .thead td { text-align: left; padding-left: 0; background: #fff; position: relative; left: var(--x, 0); z-index: 1; }
-.thead th.D { color: var(--red); } .thead th.C { color: var(--sage); }
+.thead th.D { color: var(--red); } .thead th.C { color: var(--sage); } .thead th.L { color: var(--navy); }
 .thead tr:last-child th { border-left: 1px solid var(--line); }
 .thead .bh th { color: #fff; text-align: left; padding: .3rem .6rem; text-transform: uppercase; letter-spacing: .08em; }
 .thead .bh span { display: inline-block; }
 .thead .bh .D { background: #0c0c0c; } .thead .bh .C { background: var(--sage); font-family: var(--geo); font-weight: 400; font-size: 1rem; }
 #table th[scope=row] { position: sticky; left: 0; z-index: 1; background: #fff; text-align: left; font: 400 1.125rem/1.25 var(--cond); letter-spacing: .015em; padding: .3rem .75rem .3rem 0; border-bottom: 1px solid var(--line); }
 #table td { text-align: center; padding: 0; border-bottom: 1px solid var(--line); border-left: 1px solid var(--line); height: 34px; position: relative; }
+.thead .bh .L { background: var(--navy); }
 #table td.C { background: #f3f5f1; }
+#table td.L { background: #eef0f7; }
 #table td.first, .thead tr:last-child th.first { border-left: 2px solid var(--ink); }
 #table tbody tr:hover th[scope=row], #table tbody tr:not(.cat):hover td { background: #e9e9e6; }
 #table .cat th { text-align: left; padding: 1.4rem 0 .25rem; font: 600 1.25rem/1.2 var(--cond); letter-spacing: .06em; color: var(--red); border-bottom: 1.5px solid var(--ink); }
@@ -158,8 +172,13 @@ tbody { scroll-margin-top: 4rem; }
 .pl { color: var(--mute); }
 .pt { list-style: none; display: flex; flex-wrap: wrap; gap: 0 1.1rem; padding: 0; margin: .25rem 0 .35rem; }
 .pt li { font: 600 1.125rem/1.4 var(--cond); }
-.D .pt li { color: var(--red); } .C .pt li { color: var(--sage); }
+.L .pt li { color: var(--navy); } .D .pt li { color: var(--red); } .C .pt li { color: var(--sage); }
 .pt span { font-weight: 400; color: var(--mute); }
+.prices table { width: 100%; min-width: 0; table-layout: auto; margin-top: 1.5rem; }
+.prices caption { text-align: left; font: 600 1.25rem/1.25 var(--cond); padding-bottom: .25rem; }
+.prices th, .prices td { font: 400 1.0625rem/1.25 var(--cond); padding: .35rem 0 .35rem .6rem; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+.prices th[scope=row] { text-align: left; padding-left: 0; white-space: normal; }
+.prices thead th { font-weight: 600; color: var(--navy); } .prices .pl { margin-top: .5rem; }
 .src { border-top: 1px solid var(--ink); padding-top: 1.5rem; }
 .src p { max-width: 72ch; margin-top: .6rem; }
 footer { background: #0c0c0c; color: #d9d9d7; padding: 1rem 0; }
@@ -173,8 +192,9 @@ footer { background: #0c0c0c; color: #d9d9d7; padding: 1rem 0; }
   .lineup { font-size: 1.0625rem; }
   .dodge .lineup { align-self: stretch; text-align: left; }
   #years { grid-template-columns: repeat(6, 1fr); padding: 0; } #years span { min-height: 48px; }
-  .sum, .pkgs { grid-template-columns: 1fr; gap: 2rem; }
-  .sum > *, .pkgs > *, .sum > .C, .pkgs > .C { padding: 0; border: 0; }
+  .covers.three { grid-template-columns: 1fr 1fr; } .covers.three .lancia { grid-column: 1 / -1; min-height: 0; }
+  .sum, .pkgs, .sum.n3, .pkgs.n3 { grid-template-columns: 1fr; gap: 2rem; }
+  .sum > *, .pkgs > *, .sum > .C, .pkgs > .C, .sum > .L, .pkgs > .L { padding: 0; border: 0; }
   table { --f: 11rem; min-width: calc(var(--f) + var(--n) * 4.9rem); }
   .bn { width: 100%; padding-top: .35rem; }
   .thead .bh th { padding-inline: .4rem; letter-spacing: .03em; } .thead .bh .C { letter-spacing: 0; }

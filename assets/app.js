@@ -3,10 +3,11 @@
   const $ = id => document.getElementById(id);
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const name = id => (feats[id] || items[id])[L];
-  const BR = { D: 'Dodge', C: 'Chrysler' }, MD = { D: 'Dodge Grand Caravan', C: 'Chrysler Town & Country' };
+  const BR = { D: 'Dodge', C: 'Chrysler', L: 'Lancia' }, MD = { D: 'Dodge Grand Caravan', C: 'Chrysler Town & Country', L: 'Lancia Voyager' };
+  const ALL = ['D', 'C', 'L'], PAR = { D: 'dodge', C: 'chrysler', L: 'lancia' };
   const years = Array.from({ length: 12 }, (_, i) => 2008 + i);
   // pozycje brane pod uwagę w skrócie różnic
-  const KEY = 'sunroof headhid headbeam mirfold mirmem doorman doorpow liftgate winfront1 wiprain remstart loadlevel suspPerf ac1 ac2 acauto stwlea stwwood stwheat pedals consuper conprem inv115 shades homelink leather leatherperf leathersuede leatherette cloth drv8 pass8 memory heatf heat2 bench2 benchchild stowngo swivel booster fixedbuck pow3 radiohdd radionav siriustv dvd1 dvd2 bluray sp9 bt camera parksense bsm rcp kng alarm tpmsdisp'.split(' ');
+  const KEY = 'e28 sunroof headhid headwash pedprot headbeam mirfold mirmem doorman doorpow liftgate winfront1 wiprain remstart loadlevel suspPerf ac1 ac2 acauto stwlea stwwood stwheat pedals consuper conprem inv115 shades homelink leather leatherperf leathersuede leatherette cloth drv8 pass8 memory heatf heat2 bench2 benchchild stowngo swivel booster fixedbuck pow3 radiohdd radionav siriustv dvd1 dvd2 bluray sp9 bt camera parksense bsm rcp kng alarm tpmsdisp'.split(' ');
   // braki tych cech nie są zaletą, więc nie pokazujemy ich w "standard w każdej wersji"
   const BASIC = new Set(['doorman', 'winfront1', 'ac1', 'ac2', 'bench2', 'cloth']);
 
@@ -18,12 +19,13 @@
   const st = { y: 2013, sel: {}, diff: false, q: '' };
   const car = b => cars[b + st.y];
   const code = (b, id, t) => car(b)?.f[id]?.[t] || '-';
-  const brands = () => ['D', 'C'].filter(car);
+  const brands = () => ALL.filter(car);
+  const zl = v => typeof v === 'number' ? v.toLocaleString(L === 'pl' ? 'pl-PL' : 'en-GB', { useGrouping: 'always' }) + (L === 'pl' ? ' zł' : ' PLN') : v === 'S' ? T.S : '–';
   const cols = () => brands().flatMap(b => [...st.sel[b]].sort((x, y) => x - y).map(t => [b, t]));
 
   function defaults() {
     const small = matchMedia('(max-width: 760px)').matches;
-    for (const b of ['D', 'C']) {
+    for (const b of ALL) {
       const n = car(b)?.trims.length || 0;
       st.sel[b] = new Set(small && n ? [n - 1] : Array.from({ length: n }, (_, i) => i));
     }
@@ -32,8 +34,8 @@
     const p = new URLSearchParams(location.search), y = +p.get('year');
     if (years.includes(y)) st.y = y;
     defaults();
-    for (const b of ['D', 'C']) {
-      const v = p.get(b === 'D' ? 'dodge' : 'chrysler');
+    for (const b of ALL) {
+      const v = p.get(PAR[b]);
       if (v !== null && car(b)) st.sel[b] = new Set(v.split('.').filter(x => x !== '').map(Number).filter(t => car(b).trims[t]));
     }
     st.diff = p.get('diff') === '1';
@@ -42,7 +44,7 @@
   }
   function toURL() {
     const p = new URLSearchParams({ year: st.y });
-    for (const b of brands()) if (st.sel[b].size !== car(b).trims.length) p.set(b === 'D' ? 'dodge' : 'chrysler', [...st.sel[b]].sort((a, c) => a - c).join('.'));
+    for (const b of brands()) if (st.sel[b].size !== car(b).trims.length) p.set(PAR[b], [...st.sel[b]].sort((a, c) => a - c).join('.'));
     if (st.diff) p.set('diff', 1);
     if (st.q) p.set('q', st.q);
     const s = '?' + p;
@@ -56,19 +58,24 @@
     document.querySelectorAll('.yr').forEach(e => e.textContent = st.y);
     for (const b of ['D', 'C']) $('line' + b).textContent = car(b) ? car(b).trims.join(', ') : T.ended;
     $('sideC').classList.toggle('ended', !car('C'));
+    const l = car('L');
+    if ($('sideL')) { $('sideL').hidden = !l; $('lineL').textContent = l ? l.trims.join(', ') : ''; }
+    $('covers').classList.toggle('three', !!l);
     $('years').innerHTML = years.map(y => `<label class="${cars['C' + y] ? '' : 'solo'}"><input type="radio" name="y" value="${y}"${y === st.y ? ' checked' : ''}><span>${y}</span></label>`).join('');
   }
 
   function summary() {
     const c = car('D'), d = car('C');
     $('sump').hidden = !d;
-    const note = c.note || d?.note ? ['D', 'C'].filter(b => car(b)?.note).map(b => `<p class="note"><b>${BR[b]} ${st.y}.</b> ${esc(car(b).note[L])}</p>`).join('') : '';
+    const note = brands().some(b => car(b).note) ? brands().filter(b => car(b).note).map(b => `<p class="note"><b>${BR[b]} ${st.y}.</b> ${esc(car(b).note[L])}</p>`).join('') : '';
     $('note').innerHTML = note;
     if (!d) { $('summary').innerHTML = `<p>${T.solo}</p>`; return; }
     const row = (b, id) => car(b).f[id] || '-'.repeat(car(b).trims.length);
     const any = (b, id) => /[SOPX]/.test(row(b, id)), all = (b, id) => /^S+$/.test(row(b, id));
-    const g = { onlyC: [], onlyD: [], stdC: [], stdD: [] };
-    for (const id of KEY) for (const [b, o] of [['D', 'C'], ['C', 'D']]) {
+    const g = { onlyC: [], onlyD: [], stdC: [], stdD: [], onlyL: [], stdL: [], notL: [] };
+    // Lancia to europejska odmiana Chryslera, więc porównujemy ją z nim
+    for (const id of KEY) for (const [b, o] of [['D', 'C'], ['C', 'D'], ...(car('L') ? [['L', 'C']] : [])]) {
+      if (b === 'L' && any(o, id) && !any(b, id) && !BASIC.has(id)) g.notL.push(id);
       if (any(b, id) && !any(o, id)) g['only' + b].push(id);
       else if (all(b, id) && any(o, id) && !all(o, id) && !BASIC.has(id)) g['std' + b].push(id);
     }
@@ -77,7 +84,7 @@
       return t.length === n.length ? '' : ` <small>${esc(t.join(', '))}</small>`;
     };
     const box = (k, b, w) => g[k].length ? `<h4><span>${T[k]}</span></h4><ul>${g[k].map(id => `<li>${esc(name(id))}${w ? where(b, id) : ''}</li>`).join('')}</ul>` : '';
-    $('summary').innerHTML = '<div class="sum">' + ['D', 'C'].map(b => `<div class="col ${b}"><h3>${esc(MD[b])}</h3>${box('only' + b, b, 1)}${box('std' + b, b)}${g['only' + b].length + g['std' + b].length ? '' : `<p>${T.nosum}</p>`}</div>`).join('') + '</div>';
+    $('summary').innerHTML = `<div class="sum n${brands().length}">` + brands().map(b => `<div class="col ${b}"><h3>${esc(MD[b])}</h3>${box('only' + b, b, 1)}${box('std' + b, b)}${b === 'L' ? box('notL', 'C') : ''}${g['only' + b].length + g['std' + b].length ? '' : `<p>${T.nosum}</p>`}</div>`).join('') + '</div>';
   }
 
   function trims() {
@@ -127,15 +134,23 @@
     document.querySelectorAll('#theadin .bh th').forEach(h => { const s = h.firstChild; s.style.transform = `translateX(${Math.max(0, Math.min(x + f - h.offsetLeft, h.offsetWidth - s.offsetWidth - 14))}px)`; });
   };
 
+  function prices(c) {
+    if (!c.price) return '';
+    const rows = a => a.map(o => `<tr><th scope="row">${esc(o[L])}</th>${o.v.map(v => `<td>${zl(v)}</td>`).join('')}</tr>`).join('');
+    const tab = (h, a) => `<table><caption>${h}</caption><thead><tr><td></td>${c.trims.map(t => `<th scope="col">${esc(t)}</th>`).join('')}</tr></thead><tbody>${rows(a)}</tbody></table>`;
+    return `<div class="prices">${tab(T.price, c.price)}${tab(T.optprice, c.opts)}<p class="pl">${T.pricenote}</p></div>`;
+  }
+
   function packages() {
+    $('pkgs').className = 'pkgs n' + brands().length;
     $('pkgs').innerHTML = brands().map(b => {
       const c = car(b), tn = c.trims, list = c.p.filter(p => [...st.sel[b]].some(t => p.c[t] !== '-'));
       return `<div class="pc ${b}"><h3>${esc(MD[b])}</h3>` + (list.length ? list.map(p => {
-        const tr = [...p.c].map((x, t) => x === '-' ? '' : `<li class="${x}">${esc(tn[t])}<span> ${x === 'S' ? T.pkgstd : T.pkgopt}</span></li>`).join('');
+        const tr = [...p.c].map((x, t) => x === '-' ? '' : `<li class="${x}">${esc(tn[t])}<span> ${x === 'S' ? T.pkgstd : T.pkgopt + (p.zl ? ', ' + zl(p.zl) : '')}</span></li>`).join('');
         const avail = [...p.c].map((x, i) => x === '-' ? -1 : i).filter(i => i >= 0);
         const it = p.i.map(([id, o]) => `<li>${esc(name(id))}${o && avail.some(t => !o.includes(t)) ? ` <small>(${T.only} ${esc(o.map(t => tn[t]).join(', '))})</small>` : ''}</li>`).join('');
         return `<article id="p-${b}-${p.n.replace(/\W+/g, '')}"><h4>${esc(p.n)}</h4>${L === 'pl' ? `<p class="pl">${esc(pkgs[p.n])}</p>` : ''}<ul class="pt">${tr}</ul>${it ? `<ul class="pi">${it}</ul>` : `<p class="pl">${T.noitems}</p>`}</article>`;
-      }).join('') : `<p>${T.nopkg}</p>`) + '</div>';
+      }).join('') : `<p>${T.nopkg}</p>`) + prices(c) + '</div>';
     }).join('');
   }
 
