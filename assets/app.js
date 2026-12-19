@@ -61,7 +61,7 @@
     const l = car('L');
     if ($('sideL')) { $('sideL').hidden = !l; $('lineL').textContent = l ? l.trims.join(', ') : ''; }
     $('covers').classList.toggle('three', !!l);
-    $('years').innerHTML = years.map(y => `<label class="${cars['C' + y] ? '' : 'solo'}"><input type="radio" name="y" value="${y}"${y === st.y ? ' checked' : ''}><span>${y}</span></label>`).join('');
+    $('years').innerHTML = years.map(y => `<label class="${cars['C' + y] ? '' : 'solo'}"><input type="radio" name="y" value="${y}"${y === st.y ? ' checked' : ''}><span>${y}${cars['L' + y] ? '<small>+ Lancia</small>' : ''}</span></label>`).join('');
   }
 
   function summary() {
