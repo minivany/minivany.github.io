@@ -4,10 +4,8 @@ e33|3.3L V6 Flex Fuel, 175 hp, 4-speed automatic|3.3 V6 Flex Fuel, 175 hp (177 K
 e38|3.8L V6, 197 hp, 6-speed automatic|3.8 V6, 197 hp (200 KM), automat 6-biegowy
 e40|4.0L V6, 251 hp, 6-speed automatic|4.0 V6, 251 hp (254 KM), automat 6-biegowy
 e36|3.6L Pentastar V6 Flex Fuel, 283 hp, 6-speed automatic|3.6 Pentastar V6 Flex Fuel, 283 hp (287 KM), automat 6-biegowy
-e36eu|3.6L V6 petrol, 283 PS, 6-speed automatic (European)|3.6 V6 benzyna, 283 KM, automat 6-biegowy (Europa)
 e28|2.8L diesel, 163 PS, 6-speed automatic|2.8 diesel, 163 KM, automat 6-biegowy
 dpf|Diesel particulate filter (diesel only)|Filtr cząstek stałych DPF (tylko diesel)
-autostick|AutoStick manual gear selection|Ręczna zmiana biegów AutoStick
 #mech|Chassis and mechanical|Podwozie i mechanika
 abs|4-wheel antilock disc brakes (ABS)|Hamulce tarczowe na 4 koła z ABS
 cruise|Cruise control|Tempomat

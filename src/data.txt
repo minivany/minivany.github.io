@@ -1547,7 +1547,7 @@ alarm -SS
 +Uconnect Hands-Free Group|OSS|shiftlea:1,2 stwaudio bt sirius stwlea:1,2
 ! The Town & Country was no longer offered, so this year covers the Grand Caravan only. Sunshades are for the 2nd row only. | Town & Country nie było już w ofercie, dlatego ten rocznik obejmuje tylko Grand Caravana. Rolety są tylko w 2. rzędzie.
 @L2012|Silver,Gold,Platinum
-* e36eu autostick abs cruise tipstart mirfold grillebright glass winall w17pol spare winch fuelcap acauto tilttel stwaudio conover mats clock trays baghooks cargocover intchrome ashtray stowngo headrest aux antglass airfront airside aircurt esc latch pedprot beltwarn keyless dooralert
+* e36 abs cruise tipstart mirfold grillebright glass winall w17pol spare winch fuelcap acauto tilttel stwaudio conover mats clock trays baghooks cargocover intchrome ashtray stowngo headrest aux antglass airfront airside aircurt esc latch pedprot beltwarn keyless dooralert
 e28 OOO
 dpf SSS
 loadlevel OOS
@@ -1606,8 +1606,8 @@ tpmsdisp -SS
 +Entertainment Group #2|-OO|dvd2 wheadph|12000
 +Premium Convenience Group|-OS|wiprain kng hbright|2000
 +Travel Convenience Group|OSS|rackblack:0,1 mirdim sp6:0,1 trip stwlea parksense|3500
-$3.6 petrol, 283 PS|3.6 benzyna, 283 KM|153900,165900,183900
-$2.8 diesel, 163 PS|2.8 diesel, 163 KM|167900,179900,197900
+$3.6 V6 petrol|3.6 V6 benzyna|153900,165900,183900
+$2.8 diesel|2.8 diesel|167900,179900,197900
 %Metallic or special metallic paint|Lakier metaliczny lub specjalny metaliczny|4000,4000,4000
 %Power sunroof|Elektryczny szyberdach|-,5000,-
 %Xenon headlamps|Reflektory ksenonowe|-,4000,S
